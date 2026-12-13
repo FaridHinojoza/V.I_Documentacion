@@ -1,0 +1,39 @@
+Durante el monitoreo en vivo y en ambas pasadas de la evaluación comparativa se registraron ocho métricas de rendimiento computacional, seleccionadas para caracterizar integralmente el costo de procesamiento y vincularlo de forma directa con la superficie analizada. En concreto, la velocidad en FPS y la latencia en milisegundos cuantifican la fluidez y capacidad de respuesta en tiempo real, el porcentaje de área procesada correlaciona la reducción geométrica del cerco con la carga inferencial, los consumos de CPU, memoria RAM y GPU dedicada evidencian la demanda efectiva sobre la infraestructura del servidor, el ancho de banda en kilobytes por segundo mide la carga de transmisión de video y telemetría hacia el cliente web, y el conteo simultáneo de peatones y alertas contextualiza la densidad de actividad evaluada. De manera complementaria y exclusiva en el modo de evaluación controlada, se seleccionaron cuatro métricas adimensionales de desempeño operacional calculadas contra las anotaciones de verdad de referencia mediante verdaderos positivos $TP$, falsos positivos $FP$, verdaderos negativos $TN$ y falsos negativos $FN$. Su incorporación permite comprobar que el aislamiento espacial previo no degrada la calidad de detección, ya que la precisión cuantifica la mitigación de falsas alarmas, la sensibilidad verifica que el margen asimétrico del cerco no omita eventos reales ni corte peatones en los bordes, el puntaje F1 sintetiza equilibradamente ambos criterios penalizando desbalances extremos y la exactitud refleja la proporción global de clasificaciones correctas entre merodeos y tránsitos normales. El detalle formal de estas doce métricas se sintetiza en la Tabla 3. En cada experimento dual, los resultados comparativos y las anotaciones de verdad de referencia se almacenan en la colección de evaluaciones de MongoDB asociados al propietario de la sesión y se extraen únicamente en formato JSON para el cálculo automatizado y el análisis estadístico posterior.
+
+\begin{table}[!ht]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{|l|p{2.6cm}|p{5.0cm}|c|}
+\hline
+{\bfseries Dimensión} & {\bfseries Métrica} & {\bfseries Definición operativa o formulación} & {\bfseries Unidad}\\
+\hline
+Computacional & Velocidad de procesamiento & Tasa efectiva de fotogramas por segundo con suavizado exponencial $\alpha = 0.25$ & FPS\\
+\hline
+Computacional & Latencia de inferencia & Tiempo acumulado por cuadro del detector YOLOv11m y el rastreador ByteTrack & ms\\
+\hline
+Computacional & Área procesada & Porcentaje del fotograma delimitado por el cerco calculado mediante Shoelace & \%\\
+\hline
+Computacional & Uso de procesador & Carga normalizada del proceso servidor medida continuamente con psutil & \% CPU\\
+\hline
+Computacional & Consumo de memoria & Memoria residente demandada por el proceso servidor durante el análisis & MB RAM\\
+\hline
+Computacional & Uso de unidad gráfica & Porcentaje de utilización de la GPU dedicada registrado durante el análisis del video & \% GPU\\
+\hline
+Computacional & Ancho de banda & Tasa de transferencia del flujo procesado y telemetría sobre ventana móvil de dos segundos & KB/s\\
+\hline
+Computacional & Peatones y alertas & Conteo simultáneo de individuos dentro del cerco y alertas deduplicadas & Entero\\
+\hline
+Operacional & Precisión & Proporción de alertas reales sobre el total activado definida como $TP / (TP + FP)$ & Adimensional\\
+\hline
+Operacional & Sensibilidad & Cobertura de eventos reales de merodeo definida como $TP / (TP + FN)$ & Adimensional\\
+\hline
+Operacional & Puntaje F1 & Media armónica entre precisión y sensibilidad definida como $2 \cdot \mathrm{Prec} \cdot \mathrm{Sens} / (\mathrm{Prec} + \mathrm{Sens})$ & Adimensional\\
+\hline
+Operacional & Exactitud & Proporción global de clasificaciones correctas definida como $(TP + TN) / (TP + TN + FP + FN)$ & Adimensional\\
+\hline
+\end{tabular}
+\vspace{2.5mm}
+\caption{Métricas computacionales y de desempeño operacional definidas para el monitoreo en vivo y la evaluación experimental comparativa.}\label{tab3}
+\end{table}

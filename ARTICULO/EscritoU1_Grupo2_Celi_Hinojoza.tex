@@ -137,6 +137,148 @@ Zhao et al. \cite{zhao2025} & EFT-RCNN & Área de peligro punto-región & 92.9\,
 
 A partir de la evidencia expuesta y de los resultados sintetizados en las Tablas 1 y 2, se observa que sostener una alta precisión en la detección del merodeo sin degradar la tasa de cuadros por segundo ni elevar el tiempo de respuesta del sistema requiere articular componentes específicos en las etapas de detección y rastreo peatonal. En esta tarea, resulta conveniente emplear detectores de una sola etapa de la familia YOLO junto con algoritmos de rastreo livianos como ByteTrack o DeepSORT \cite{lee2026,li2024,vu2026,zhang2023,kanu2021}, evitando extractores pesados de apariencia en toda la escena que reducen de forma drástica los cuadros por segundo \cite{li2024}. Para superar la limitación de las zonas fijas que solo descartan detecciones después de examinar la escena completa durante el monitoreo \cite{lee2026,fedosov2021,vu2026}, se plantea evaluar cercos virtuales dinámicos que permitan al usuario definir y reajustar manualmente los límites del área de interés según los requerimientos de vigilancia de la escena, concentrando el análisis exclusivamente en dicha región activa. Finalmente, dentro del área delimitada se pueden integrar criterios de tiempo de permanencia y cambios de dirección para identificar el merodeo \cite{jiang2022,li2024,m2022,zhang2023}, tomando los resultados de Li y Huang \cite{li2024} como referencia comparativa sobre conjuntos de datos públicos como MOT17, MOT20 e IITB-Corridor \cite{li2024,zhang2023} para futuras mediciones controladas de costo computacional y exactitud.
 
+\section{Materiales y métodos}
+
+En esta sección se detallan el diseño metodológico, los materiales y herramientas tecnológicas, la arquitectura modular, la formulación matemática del cerco virtual dinámico, el motor de seguimiento y detección de merodeo, así como el protocolo de evaluación experimental comparativa empleados para validar el enfoque propuesto en condiciones controladas.
+
+\subsection{Enfoque metodológico, materiales y herramientas}
+
+Con el propósito de determinar si la delimitación espacial previa a la inferencia reduce el costo computacional sin degradar la precisión en la detección de merodeo peatonal y trayectorias recurrentes, se adoptó un diseño metodológico experimental comparativo aplicado al desarrollo y validación de un sistema inteligente de videovigilancia. Bajo este enfoque, se integraron técnicas de geometría poligonal, recorte adaptativo previo a la inferencia y seguimiento cinemático multiobjeto dentro de un protocolo de evaluación controlada en dos condiciones, contrastando el procesamiento acotado mediante cercos virtuales dinámicos frente al análisis convencional sobre la escena completa. De manera complementaria, para organizar la construcción iterativa e incremental de los módulos del sistema se seleccionó el marco de trabajo Scrum, el cual permitió estructurar entregas funcionales verificables, incorporar requisitos emergentes durante el desarrollo y validar continuamente cada componente.
+
+Para operacionalizar la detección de merodeo y trayectorias recurrentes en coherencia con las exigencias de bajo costo computacional y dinamismo espacial del estudio, se seleccionó el criterio discriminante de Zhang et al. \cite{zhang2023} frente a otras alternativas de la literatura sobre cinco ejes técnicos. En primer lugar, la regla de Zhang et al. \cite{zhang2023} opera mediante aritmética escalar y producto escalar en complejidad constante $O(1)$ por individuo sin colas extensas ni redes neuronales secundarias adicionales, preservando las ganancias de velocidad aportadas por el cerco virtual. En segundo lugar, frente a enfoques no supervisados que exigen entrenar sobre prolongados volúmenes de trayectorias en escenas fijas \cite{jiang2022,kanu2021,jeoung2026} o esquemas dependientes de calibración geométrica específica por cámara \cite{lee2026}, dicho criterio resulta determinista y libre de entrenamiento por escenario, escalando sus umbrales proporcionalmente a la caja envolvente del polígono trazado para operar de inmediato sobre cualquier cerco nuevo de cuatro a seis vértices con ajuste de sensibilidad en vivo. En tercer lugar, supera a las reglas puramente temporales \cite{m2022}, ciegas ante desplazamientos repetitivos en vaivén ejecutados por debajo del tiempo límite, al integrar permanencia temporal o deambulación espacial. En cuarto lugar, exige de forma simultánea el cumplimiento de desplazamiento acumulado por ejes y cambios angulares ponderados, lo cual, reforzado con un filtro espacial de banda muerta, mitiga tanto falsas alarmas de transeúntes en línea recta con puntaje angular nulo como las vibraciones de caja en peatones inmóviles. Finalmente, la presente investigación supera dos brechas documentadas del propio estudio de Zhang et al. \cite{zhang2023}, sustituyendo su procesamiento de fotograma completo por el aislamiento espacial previo del cerco virtual y reemplazando su validación puramente visual y cualitativa por una evaluación cuantitativa formal de métricas computacionales y de desempeño operacional sobre un conjunto de datos público anotado.
+
+Para la construcción y ejecución de la solución se empleó Python 3.11 como lenguaje principal debido a su compatibilidad directa con ecosistemas de visión artificial y servicios asíncronos, articulado con el marco FastAPI sobre ASGI para exponer servicios REST y canales WebSocket bidireccionales de baja latencia junto con Pydantic v2 para la validación estricta de contratos de datos. En el procesamiento visual se seleccionó Ultralytics YOLOv11m con pesos preentrenados en COCO como detector peatonal de una sola etapa frente a YOLOv12, cuyas capas centradas en atención incrementan el consumo de memoria y penalizan la velocidad en lote unitario, y frente a YOLOX-S, que exhibe una mayor brecha de precisión en peatones lejanos o de baja escala \cite{li2024,vu2026}. Para el seguimiento multiobjeto se eligió ByteTrack en modo estándar frente a extractores profundos de apariencia que degradan la tasa de cuadros por segundo \cite{li2024} y frente a OC-SORT, debido a su integración nativa en Ultralytics y su acoplamiento directo con YOLOv11m. Complementariamente, se integraron OpenCV sin interfaz gráfica para la decodificación de video en memoria y la anotación fotográfica, y NumPy para las operaciones matriciales de seguimiento y geometría computacional. El componente de interacción del cliente se implementó con HTML5, lienzo Canvas bidimensional, JavaScript ES6 nativo y Tailwind CSS para facilitar la construcción de vistas modulares en la interfaz web del sistema. Para la seguridad y persistencia aislada se incorporaron Bcrypt en el cifrado de credenciales, PyJWT en la gestión de sesiones únicas, protocolo SMTP con cifrado STARTTLS o SSL/TLS en la recuperación de acceso y MongoDB local con el controlador PyMongo, prefiriendo este motor documental frente a opciones relacionales SQL por su flexibilidad de esquema y comodidad para registrar datos heterogéneos como cuentas de usuario, evidencias fotográficas codificadas, configuraciones poligonales de prueba y registros de métricas y verdad de referencia. El sistema se desplegó de forma conjunta mediante Docker y Docker Compose dentro de una máquina virtual en el servidor del campus universitario con sistema operativo Linux Ubuntu Server 24, ocho núcleos de CPU, ocho gigabytes de memoria RAM y una unidad de procesamiento gráfico GPU dedicada para ejecutar el aplicativo, la base de datos y los modelos de visión artificial en un entorno portátil. Como datos experimentales y recursos de evaluación se emplearon secuencias en formato MP4 procedentes de conjuntos públicos de videovigilancia peatonal acompañadas de registros de verdad de referencia, utilizando la librería psutil y la telemetría de la unidad gráfica para medir el consumo de recursos en tiempo real junto con exportación estructurada en formato JSON.
+
+En consonancia con el alcance del estudio, se definieron criterios explícitos de inclusión y exclusión sobre los datos y la operación del sistema. Se incluyeron únicamente archivos de video en formato MP4 por razones de simplicidad operativa, estandarización y compatibilidad nativa directa con los decodificadores de OpenCV y los navegadores web modernos, evitando complejidad adicional de transcodificación entre múltiples contenedores multimedia. Asimismo, se incluyeron exclusivamente detecciones correspondientes a la clase peatonal humana de COCO, conjunto de datos público con el que viene preentrenado el modelo YOLOv11m seleccionado, polígonos cerrados de entre cuatro y seis vértices definidos en memoria por cada sesión, la evaluación tridimensional de merodeo basada en permanencia, desplazamiento por ejes y cambios angulares ponderados \cite{zhang2023}, y la ejecución conjunta sobre la máquina virtual del servidor con CPU, GPU dedicada y memoria RAM. Por el contrario, se excluyeron otros formatos de video distintos de MP4, el almacenamiento permanente de videos completos o cercos preconfigurados en base de datos, polígonos fuera del rango de cuatro a seis vértices o múltiples cercos simultáneos en una misma escena, clases de objetos no peatonales, el entrenamiento o ajuste fino de redes desde cero, la extracción profunda de apariencia para reidentificación visual, la biometría facial, las jerarquías de roles o sesiones simultáneas por cuenta, la grabación continua, el control motorizado de cámara, el procesamiento de audio y la activación de sirenas físicas.
+
+\subsection{Arquitectura del sistema, acceso seguro y adquisición de video}
+
+El sistema se estructuró bajo una arquitectura cliente-servidor modular en tres capas que desacopla la capa de presentación en el navegador web, la capa de lógica de servicios REST, WebSocket y visión artificial, y la capa de infraestructura de persistencia documental y mensajería, tal como se ilustra en la Figura 2. Esta organización aisló las reglas geométricas y de merodeo de los detalles de transporte y almacenamiento, permitiendo ejecutar la inferencia neuronal en un grupo dedicado de hilos de trabajo con exclusión mutua para evitar bloqueos en el bucle asíncrono del servidor. Asimismo, el empaquetado mediante Docker Compose orquestó dentro de la máquina virtual con Linux Ubuntu Server 24 el servicio de aplicación y la instancia local de MongoDB con únicamente tres colecciones cerradas destinadas a usuarios, alertas y evaluaciones, asegurando la portabilidad y reproducibilidad del entorno experimental.
+
+\begin{figure}[!ht]
+\centering
+\fbox{\parbox[c][4.8cm][c]{0.88\textwidth}{\centering\small [Espacio reservado para Figura 2 --- Insertar diagrama de arquitectura general del sistema]}}
+\caption{Arquitectura general por capas y flujo de procesamiento del sistema de vigilancia inteligente basado en cercos virtuales dinámicos.}\label{fig2}
+\end{figure}
+
+Con el fin de resguardar la integridad de las sesiones experimentales en entornos multiusuario sin jerarquías de roles ni personalización de perfiles, se implementó un subsistema de acceso con registro directo que valida la unicidad de nombre de usuario y correo electrónico y almacena las contraseñas cifradas mediante Bcrypt con doce rondas. Al autenticarse, el servidor genera un token JWT firmado con HMAC-SHA256 que incorpora un identificador único de sesión persistido atómicamente en MongoDB, de modo que todo nuevo inicio de sesión revoca de inmediato cualquier sesión previa y asegura unicidad no recurrente por cuenta. La recuperación de contraseñas se estructuró en dos etapas mediante un código numérico aleatorio de seis dígitos con vigencia de quince minutos enviado por correo electrónico vía SMTP, mientras que las cabeceras HTTP de política de seguridad de contenido y el aislamiento por identificador de propietario protegieron tanto el canal web como la consulta de alertas y evaluaciones.
+
+La adquisición continua de video en tiempo real se diseñó bajo un esquema dual capaz de operar tanto con cámaras locales conectadas al equipo del operador mediante WebRTC como con cámaras IP en red a través del protocolo RTSP sobre transporte TCP con búfer restringido a un fotograma para evitar pérdida de cuadros clave en flujos codificados en HEVC o H.264. Debido a que los navegadores web no decodifican de forma nativa transmisiones RTSP, el servidor asumió la captura directa mediante OpenCV y FFmpeg aplicando saneamiento de direcciones y lista blanca de protocolos para prevenir accesos no autorizados, escalando dinámicamente la resolución de transmisión y emitiendo los fotogramas procesados por el canal WebSocket autenticado. Para evitar la saturación de memoria y la latencia acumulada durante el monitoreo en vivo, la transmisión integró un mecanismo de contrapresión que solicita el análisis de un nuevo fotograma únicamente cuando la inferencia previa ha concluido y existe un cerco virtual cerrado.
+
+\subsection{Modelo matemático del cerco virtual dinámico y aislamiento preinferencia}
+
+En correspondencia con el objetivo de la investigación, el cerco virtual dinámico se concibió como una región poligonal que permite al usuario definir y reajustar manualmente los límites del área de interés según los requerimientos de vigilancia de la escena. Desde la perspectiva de interacción humano-computador y principios de usabilidad de la norma ISO 9241, el flujo interactivo sobre el lienzo web vincula directamente la acción del operador al marcar o arrastrar vértices con la validación geométrica inmediata, la retroalimentación visual del área cubierta y la actualización continua del estado del cerco sin detener la transmisión de video ni almacenar cercos preconfigurados en base de datos. Cada polígono reside exclusivamente en la memoria volátil de la sesión activa y se modela como una secuencia ordenada de vértices normalizados respecto al ancho y alto del fotograma
+
+\begin{equation}
+V = \{(x_1, y_1), (x_2, y_2), \dots, (x_N, y_N)\}, \quad 4 \le N \le 6,
+\end{equation}
+
+donde cada coordenada satisface $(x_i, y_i) \in [0, 1]^2$ y se rechaza cualquier par consecutivo idéntico para impedir geometrías degeneradas. Esta normalización asegura invariancia frente a cambios de resolución entre la fuente de captura y el dispositivo de visualización. El límite inferior de cuatro vértices se estableció para representar fielmente zonas rectangulares o trapezoidales proyectadas en perspectiva sobre pasillos, accesos y aceras de vigilancia, superando la rigidez de un triángulo que dejaría zonas ciegas o abarcaría áreas sin interés. Por su parte, el límite superior de seis vértices otorga flexibilidad suficiente para contornear columnas, esquinas u obstáculos arquitectónicos irregulares sin incrementar la complejidad del trazado manual para el usuario ni propiciar polígonos autointersecados. La superficie relativa delimitada por el cerco se calcula de manera instantánea mediante la fórmula del agrimensor de Gauss o Shoelace
+
+\begin{equation}
+A = \frac{1}{2} \left| \sum_{i=1}^{N} (x_i y_{i+1} - x_{i+1} y_i) \right|, \quad (x_{N+1}, y_{N+1}) = (x_1, y_1),
+\end{equation}
+
+expresando el porcentaje de área procesada respecto a la escena completa como $P_A = A \times 100$. Esta magnitud permite correlacionar cuantitativamente la reducción espacial del área vigilada con la disminución del tiempo de inferencia y del consumo de recursos computacionales.
+
+A diferencia de los enfoques de la literatura que ejecutan el detector sobre la totalidad del cuadro y aplican los polígonos solo como filtro posterior \cite{lee2026,fedosov2021,vu2026}, la arquitectura implementada aísla la zona activa antes de invocar la red convolucional. A partir de los extremos del polígono $x_{\min}$, $y_{\min}$, $x_{\max}$ y $y_{\max}$, se construye una caja envolvente expandida con un margen asimétrico que utiliza un factor base $\delta = 0.15$ en los bordes laterales e inferior y un margen superior reforzado $\delta_{\mathrm{sup}} = \max(1.5\delta, 0.18)$ para preservar íntegramente cabeza, hombros y torso de los peatones cuyos pies se sitúan cerca del límite superior del cerco
+
+\begin{equation}
+\mathrm{ROI} = \left[\max(0, x_{\min} - \delta),\; \max(0, y_{\min} - \delta_{\mathrm{sup}}),\; \min(1, x_{\max} + \delta),\; \min(1, y_{\max} + \delta)\right].
+\end{equation}
+
+Sobre el subfotograma recortado de dimensiones $w_{\mathrm{roi}}$ y $h_{\mathrm{roi}}$ en píxeles, la resolución de entrada del detector se ajusta dinámicamente al múltiplo de 32 inmediatamente superior dentro del intervalo acotado entre 160 y 640 píxeles según la expresión
+
+\begin{equation}
+\mathrm{imgsz} = \min\!\left(640,\; \max\!\left(160,\; 32 \cdot \left\lceil \frac{\max(w_{\mathrm{roi}}, h_{\mathrm{roi}})}{32} \right\rceil\right)\right).
+\end{equation}
+
+Este escalado dinámico evita redimensionar de forma rígida recortes pequeños hacia resoluciones máximas y reduce directamente las operaciones en coma flotante durante la inferencia. Sobre el subfotograma resultante opera el detector YOLOv11m configurado exclusivamente para la clase humana de COCO con umbral de confianza de 0.35. Una vez obtenidas las cajas delimitadoras en coordenadas locales del recorte, se aplica una transformación afín para reproyectarlas al espacio global normalizado $[0, 1]^2$. Con el propósito de descartar personas que ingresaron únicamente en el margen rectangular de seguridad pero permanecen fuera del polígono real, se evalúa el punto de apoyo plantar $p_{\mathrm{pies}} = ((x_1 + x_2)/2, y_2)$ y el centroide mediante el algoritmo de cruce de rayos fundamentado en el teorema de la curva de Jordan
+
+\begin{equation}
+\mathrm{Inclusion}(x_p, y_p) = \left\{ \begin{array}{ll} 1, & \mathrm{si}\; K \bmod 2 = 1 \\ 0, & \mathrm{si}\; K \bmod 2 = 0 \end{array} \right.,
+\end{equation}
+
+donde $K$ contabiliza las intersecciones de una semirrecta horizontal con las $N$ aristas del polígono en complejidad lineal $O(N)$. La Figura 3 contrasta visualmente el procesamiento tradicional sobre escena completa frente al recorte preinferencia con margen asimétrico y filtrado exacto por polígono.
+
+\begin{figure}[!ht]
+\centering
+\fbox{\parbox[c][4.8cm][c]{0.88\textwidth}{\centering\small [Espacio reservado para Figura 3 --- Insertar comparativa visual de escena completa frente a recorte preinferencia con cerco virtual dinámico]}}
+\caption{Comparativa entre la escena completa y el aislamiento espacial previo a la inferencia mediante cerco virtual dinámico con margen asimétrico superior.}\label{fig3}
+\end{figure}
+
+\subsection{Seguimiento peatonal, detección de merodeo y generación de evidencias}
+
+Para sostener la continuidad de identidad de cada peatón en vivo, el rastreador ByteTrack en modo estándar opera directamente sobre las coordenadas globales normalizadas $[0, 1]^2$ mediante un filtro de Kalman de ocho dimensiones compuesto por centro, ancho, alto y sus respectivas velocidades espaciales, acoplado a una asociación bipartita en dos pasadas que vincula primero detecciones de alta confianza iguales o superiores a 0.35 y rescata en segunda instancia detecciones de confianza entre 0.15 y 0.35 durante oclusiones parciales. Operar en el espacio global normalizado impide intercambios falsos de identificador cuando el operador desplaza vértices del cerco en vivo y mantiene en memoria una cola circular acotada de hasta treinta posiciones históricas por peatón para trazar su trayectoria sobre el lienzo.
+
+Sobre las pistas validadas geométricamente dentro del polígono opera el motor tridimensional de merodeo basado en el criterio discriminante de Zhang et al. \cite{zhang2023} ejecutado en complejidad constante $O(1)$ en tiempo y memoria por individuo. Por una parte, el módulo acumula el tiempo efectivo de estancia en segundos $T_{\mathrm{total}}$ para cada identificador incorporando una tolerancia ante oclusiones breves de tres segundos con el fin de evitar reinicios prematuros del temporizador cuando una persona queda oculta momentáneamente. Por otra parte, para identificar trayectorias recurrentes evitando falsos positivos en peatones inmóviles o transeúntes en línea recta, se aplica un filtro espacial de banda muerta que suprime las microoscilaciones de la caja delimitadora y se acumulan los desplazamientos horizontal $D_W$ y vertical $D_H$ junto con un puntaje ponderado de cambios angulares $N_{\mathrm{angle}}$ calculado mediante producto escalar normalizado, donde giros superiores a $90^\circ$ suman una unidad y giros superiores a $160^\circ$ suman dos unidades. Los umbrales espaciales se escalan proporcionalmente al ancho $W_{\mathrm{cerco}}$ y alto $H_{\mathrm{cerco}}$ de la caja envolvente del cerco mediante $D_{\mathrm{th},W} = k_D \cdot W_{\mathrm{cerco}}$ y $D_{\mathrm{th},H} = k_D \cdot H_{\mathrm{cerco}}$, confirmando el evento de merodeo únicamente cuando se cumple la regla combinada
+
+\begin{equation}
+\big(T_{\mathrm{total}} \ge T_{\mathrm{umbral}}\big) \;\lor\; \Big(\big(D_W > D_{\mathrm{th},W} \lor D_H > D_{\mathrm{th},H}\big) \land \big(N_{\mathrm{angle}} > N_{\mathrm{th}}\big)\Big).
+\end{equation}
+
+De este modo, el algoritmo diferencia a los transeúntes que cruzan en línea recta o realizan giros cortos sin recorrido significativo frente a individuos que describen trayectorias de ida y vuelta o circuitos repetitivos dentro del cerco, soportando tres perfiles calibrados de sensibilidad denominados baja, media y alta, con factor espacial y umbral angular respectivos de $2.5\times$ y más de ocho puntos, $1.5\times$ y más de cuatro puntos como configuración canónica, y $1.0\times$ y más de dos puntos.
+
+El comportamiento operativo del cerco se gobierna mediante una máquina determinista de tres estados con actualización atómica de parámetros en caliente. El operador puede modificar el umbral de permanencia entre cinco y trescientos segundos, con valor inicial de quince segundos, y ajustar la sensibilidad de trayectoria recurrente sin detener la cámara ni perder las pistas ni los acumuladores activos. En estado normal, representado en color verde, el cerco cerrado no registra peatones en condición de seguimiento prolongado. Cuando uno o más individuos permanecen dentro del polígono sin rebasar aún los criterios configurados, el sistema transita al estado en observación en color amarillo. Finalmente, cuando un peatón supera el tiempo de permanencia establecido o verifica la regla combinada de distancia y cambio angular, el cerco cambia al estado de alerta confirmada en color rojo, mostrando además el puntaje angular acumulado sobre la etiqueta de cada peatón en el lienzo, tal como se ilustra en la Figura 4.
+
+\begin{figure}[!ht]
+\centering
+\fbox{\parbox[c][4.8cm][c]{0.88\textwidth}{\centering\small [Espacio reservado para Figura 4 --- Insertar captura del cerco virtual en estado de alerta confirmada y visor de evidencia fotográfica anotada]}}
+\caption{Transición visual de la máquina de estados del cerco virtual dinámico y captura fotográfica anotada de una alerta confirmada de merodeo.}\label{fig4}
+\end{figure}
+
+Cada confirmación deduplicada de alerta dispara de forma asíncrona la generación automática de evidencia fotográfica mediante OpenCV, dibujando sobre el fotograma exacto el polígono en rojo, la caja delimitadora con el identificador de seguimiento, la duración acumulada y la estela del recorrido. La imagen se codifica en formato JPEG y se persiste en la colección de alertas de MongoDB local vinculada al identificador del usuario autenticado, sin almacenar flujos completos de video. De manera complementaria, el módulo de historial y reportes permite consultar cronológicamente los eventos propios del usuario, filtrar las alertas según su motivo de disparo entre exceso de permanencia o trayectoria recurrente, inspeccionar la evidencia fotográfica ampliada con descarga directa en formato JPEG y exportar los registros consolidados de alertas y evaluaciones en formato JSON.
+
+\subsection{Protocolo de evaluación experimental comparativa y métricas}
+
+Para medir de manera aislada y confiable el impacto de los cercos virtuales dinámicos frente al procesamiento de escena completa, se desarrolló un entorno de evaluación experimental dual sobre secuencias de video en formato MP4. En cada ensayo, el sistema valida el archivo de entrada, extrae el primer fotograma para que el usuario trace en esa interacción un cerco de cuatro a seis vértices con cálculo inmediato del porcentaje de área ocupada y ejecuta de forma efímera dos pasadas secuenciales independientes sobre la infraestructura de la máquina virtual del servidor sin almacenar el video en la base de datos. La primera pasada aplica la estrategia de cerco virtual dinámico con recorte preinferencia, escalado dinámico y filtrado por cruce de rayos, mientras que la segunda pasada evalúa la condición de control sobre el cien por ciento de la escena empleando exactamente el mismo detector YOLOv11m, el mismo rastreador ByteTrack en modo estándar y las mismas reglas de merodeo de Zhang et al. \cite{zhang2023}. La Figura 5 presenta la disposición de este entorno comparativo dual.
+
+\begin{figure}[!ht]
+\centering
+\fbox{\parbox[c][4.8cm][c]{0.88\textwidth}{\centering\small [Espacio reservado para Figura 5 --- Insertar captura del entorno de evaluación experimental comparativa dual sobre video MP4]}}
+\caption{Interfaz del módulo de evaluación experimental comparativa entre la condición con cerco virtual dinámico y el análisis de escena completa.}\label{fig5}
+\end{figure}
+
+Durante el monitoreo en vivo y en ambas pasadas de la evaluación comparativa se registraron ocho métricas de rendimiento computacional, seleccionadas para caracterizar integralmente el costo de procesamiento y vincularlo de forma directa con la superficie analizada. En concreto, la velocidad en FPS y la latencia en milisegundos cuantifican la fluidez y capacidad de respuesta en tiempo real, el porcentaje de área procesada correlaciona la reducción geométrica del cerco con la carga inferencial, los consumos de CPU, memoria RAM y GPU dedicada evidencian la demanda efectiva sobre la infraestructura del servidor, el ancho de banda en kilobytes por segundo mide la carga de transmisión de video y telemetría hacia el cliente web, y el conteo simultáneo de peatones y alertas contextualiza la densidad de actividad evaluada. De manera complementaria y exclusiva en el modo de evaluación controlada, se seleccionaron cuatro métricas adimensionales de desempeño operacional calculadas contra las anotaciones de verdad de referencia mediante verdaderos positivos $TP$, falsos positivos $FP$, verdaderos negativos $TN$ y falsos negativos $FN$. Su incorporación permite comprobar que el aislamiento espacial previo no degrada la calidad de detección, ya que la precisión cuantifica la mitigación de falsas alarmas, la sensibilidad verifica que el margen asimétrico del cerco no omita eventos reales ni corte peatones en los bordes, el puntaje F1 sintetiza equilibradamente ambos criterios penalizando desbalances extremos y la exactitud refleja la proporción global de clasificaciones correctas entre merodeos y tránsitos normales. El detalle formal de estas doce métricas se sintetiza en la Tabla 3. En cada experimento dual, los resultados comparativos y las anotaciones de verdad de referencia se almacenan en la colección de evaluaciones de MongoDB asociados al propietario de la sesión y se extraen únicamente en formato JSON para el cálculo automatizado y el análisis estadístico posterior.
+
+\begin{table}[!ht]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{|l|p{2.6cm}|p{5.0cm}|c|}
+\hline
+{\bfseries Dimensión} & {\bfseries Métrica} & {\bfseries Definición operativa o formulación} & {\bfseries Unidad}\\
+\hline
+Computacional & Velocidad de procesamiento & Tasa efectiva de fotogramas por segundo con suavizado exponencial $\alpha = 0.25$ & FPS\\
+\hline
+Computacional & Latencia de inferencia & Tiempo acumulado por cuadro del detector YOLOv11m y el rastreador ByteTrack & ms\\
+\hline
+Computacional & Área procesada & Porcentaje del fotograma delimitado por el cerco calculado mediante Shoelace & \%\\
+\hline
+Computacional & Uso de procesador & Carga normalizada del proceso servidor medida continuamente con psutil & \% CPU\\
+\hline
+Computacional & Consumo de memoria & Memoria residente demandada por el proceso servidor durante el análisis & MB RAM\\
+\hline
+Computacional & Uso de unidad gráfica & Porcentaje de utilización de la GPU dedicada registrado durante el análisis del video & \% GPU\\
+\hline
+Computacional & Ancho de banda & Tasa de transferencia del flujo procesado y telemetría sobre ventana móvil de dos segundos & KB/s\\
+\hline
+Computacional & Peatones y alertas & Conteo simultáneo de individuos dentro del cerco y alertas deduplicadas & Entero\\
+\hline
+Operacional & Precisión & Proporción de alertas reales sobre el total activado definida como $TP / (TP + FP)$ & Adimensional\\
+\hline
+Operacional & Sensibilidad & Cobertura de eventos reales de merodeo definida como $TP / (TP + FN)$ & Adimensional\\
+\hline
+Operacional & Puntaje F1 & Media armónica entre precisión y sensibilidad definida como $2 \cdot \mathrm{Prec} \cdot \mathrm{Sens} / (\mathrm{Prec} + \mathrm{Sens})$ & Adimensional\\
+\hline
+Operacional & Exactitud & Proporción global de clasificaciones correctas definida como $(TP + TN) / (TP + TN + FP + FN)$ & Adimensional\\
+\hline
+\end{tabular}
+\vspace{2.5mm}
+\caption{Métricas computacionales y de desempeño operacional definidas para el monitoreo en vivo y la evaluación experimental comparativa.}\label{tab3}
+\end{table}
+
 \begin{thebibliography}{19}
 
 \bibitem{choudhry2023}

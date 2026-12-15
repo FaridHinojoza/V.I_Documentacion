@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="560" viewBox="0 0 1440 560" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#1F2937"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#B91C1C"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#047857"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1440" height="560" fill="#FFFFFF"/>
+
+  <!-- ==================== LEFT BLOCK: HCI & WCAG 2.1 AA ==================== -->
+  <rect x="18" y="18" width="540" height="524" rx="12" fill="#F9FAFB" stroke="#374151" stroke-width="1.6"/>
+  <rect x="18" y="18" width="540" height="44" rx="12" fill="#E5E7EB" stroke="#374151" stroke-width="1.6"/>
+  <text x="36" y="46" font-size="15.5" font-weight="700" fill="#111827">HCI Loop &amp; Accessibility (ISO 9241 · WCAG 2.1 AA)</text>
+
+  <!-- Step 1: Operator Direct Manipulation -->
+  <rect x="44" y="84" width="488" height="92" rx="9" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.5"/>
+  <text x="62" y="109" font-size="13.5" font-weight="700" fill="#1E3A8A">1. Operator Controls &amp; Direct Manipulation</text>
+  <text x="62" y="131" font-size="11.8" fill="#374151">• Place and drag 4–6 polygon vertices live on HTML5 2D Canvas</text>
+  <text x="62" y="150" font-size="11.8" fill="#374151">• Live sliders: dwell time (5–300 s, default 15 s) &amp; sensitivity (Low / Med / High)</text>
+  <text x="62" y="168" font-size="11.5" fill="#4B5563">• Keyboard navigation &amp; semantic ARIA labels across forms and modals</text>
+
+  <line x1="288" y1="176" x2="288" y2="210" stroke="#1F2937" stroke-width="1.7" marker-end="url(#arrow)"/>
+
+  <!-- Step 2: Immediate Validation & Error Prevention -->
+  <rect x="44" y="214" width="488" height="92" rx="9" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="62" y="239" font-size="13.5" font-weight="700" fill="#111827">2. Real-Time Validation &amp; Atomic Hot Update</text>
+  <text x="62" y="261" font-size="11.8" fill="#374151">• Error prevention: blocks duplicate consecutive vertices &amp; invalid counts</text>
+  <text x="62" y="280" font-size="11.8" fill="#374151">• Instant Shoelace area % feedback without halting live video stream</text>
+  <text x="62" y="298" font-size="11.5" fill="#4B5563">• Atomic parameter update preserves active ByteTrack IDs and timers</text>
+
+  <line x1="288" y1="306" x2="288" y2="340" stroke="#1F2937" stroke-width="1.7" marker-end="url(#arrow)"/>
+
+  <!-- Step 3: Multimodal Accessible Feedback -->
+  <rect x="44" y="344" width="488" height="174" rx="9" fill="#FFFFFF" stroke="#047857" stroke-width="1.5"/>
+  <text x="62" y="370" font-size="13.5" font-weight="700" fill="#065F46">3. WCAG 2.1 AA Multimodal Perceptual Redundancy</text>
+  <text x="62" y="394" font-size="11.8" fill="#374151">• Non-color-only state cues for color-vision deficiency support:</text>
+  <!-- 3 Accessible Badge Samples -->
+  <rect x="64" y="408" width="136" height="32" rx="6" fill="#DCFCE7" stroke="#047857" stroke-width="2"/>
+  <text x="132" y="429" font-size="11.5" font-weight="700" fill="#065F46" text-anchor="middle">NORMAL (Solid)</text>
+
+  <rect x="216" y="408" width="144" height="32" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="288" y="429" font-size="11.5" font-weight="700" fill="#92400E" text-anchor="middle">OBSERVING (Dash)</text>
+
+  <rect x="376" y="408" width="136" height="32" rx="6" fill="#FEE2E2" stroke="#B91C1C" stroke-width="2.6"/>
+  <text x="444" y="429" font-size="11.5" font-weight="700" fill="#991B1B" text-anchor="middle">ALERT! (Bold)</text>
+
+  <text x="62" y="464" font-size="11.8" fill="#374151">• Explicit numeric labels on canvas: Track ID, dwell timer (s), angular score ∠</text>
+  <text x="62" y="484" font-size="11.8" fill="#374151">• High foreground/background contrast ratios &amp; clear sans-serif hierarchy</text>
+  <text x="62" y="504" font-size="11.8" fill="#374151">• Live telemetry panel synchronized with fence state transitions</text>
+
+  <!-- Connector between Left HCI block and Right FSM block -->
+  <line x1="558" y1="260" x2="604" y2="260" stroke="#1F2937" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="604" y1="428" x2="562" y2="428" stroke="#047857" stroke-width="2" marker-end="url(#arrow-green)"/>
+
+  <!-- ==================== RIGHT BLOCK: DETERMINISTIC 3-STATE FSM ==================== -->
+  <rect x="608" y="18" width="814" height="524" rx="12" fill="#F9FAFB" stroke="#1F2937" stroke-width="1.6"/>
+  <rect x="608" y="18" width="814" height="44" rx="12" fill="#DBEAFE" stroke="#1F2937" stroke-width="1.6"/>
+  <text x="626" y="46" font-size="15.5" font-weight="700" fill="#1E3A8A">Deterministic Three-State Virtual Fence Machine &amp; Evidence Pipeline</text>
+
+  <!-- STATE 1: NORMAL (GREEN) -->
+  <rect x="634" y="96" width="206" height="148" rx="12" fill="#DCFCE7" stroke="#047857" stroke-width="2.4"/>
+  <rect x="634" y="96" width="206" height="34" rx="12" fill="#047857"/>
+  <text x="737" y="118" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">STATE 1: NORMAL</text>
+  <text x="737" y="152" font-size="11.8" font-weight="700" fill="#065F46" text-anchor="middle">Green · Solid Polygon</text>
+  <text x="648" y="176" font-size="11.2" fill="#1F2937">• Closed 4–6 vertex fence</text>
+  <text x="648" y="196" font-size="11.2" fill="#1F2937">• No validated pedestrian</text>
+  <text x="648" y="212" font-size="11.2" fill="#1F2937">  accumulating stay inside</text>
+  <text x="648" y="232" font-size="11.2" fill="#1F2937">• Continuous idle monitoring</text>
+
+  <!-- STATE 2: UNDER OBSERVATION (YELLOW) -->
+  <rect x="912" y="96" width="218" height="148" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="2.4" stroke-dasharray="8 4"/>
+  <rect x="912" y="96" width="218" height="34" rx="12" fill="#B45309"/>
+  <text x="1021" y="118" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">STATE 2: OBSERVATION</text>
+  <text x="1021" y="152" font-size="11.8" font-weight="700" fill="#92400E" text-anchor="middle">Yellow · Dashed Polygon</text>
+  <text x="926" y="176" font-size="11.2" fill="#1F2937">• ≥ 1 pedestrian inside fence</text>
+  <text x="926" y="196" font-size="11.2" fill="#1F2937">• Accumulating T_total &lt; T_th</text>
+  <text x="926" y="216" font-size="11.2" fill="#1F2937">• Tracking D_W, D_H &amp; N_angle</text>
+  <text x="926" y="232" font-size="11.2" fill="#1F2937">• 3 s occlusion tolerance</text>
+
+  <!-- STATE 3: CONFIRMED ALERT (RED) -->
+  <rect x="1192" y="96" width="210" height="148" rx="12" fill="#FEE2E2" stroke="#B91C1C" stroke-width="3"/>
+  <rect x="1192" y="96" width="210" height="34" rx="12" fill="#B91C1C"/>
+  <text x="1297" y="118" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">STATE 3: ALERT</text>
+  <text x="1297" y="152" font-size="11.8" font-weight="700" fill="#991B1B" text-anchor="middle">Red · Bold Polygon</text>
+  <text x="1204" y="176" font-size="11.2" fill="#1F2937">• T_total ≥ T_th  OR</text>
+  <text x="1204" y="194" font-size="11.2" fill="#1F2937">• (D_W &gt; D_th,W ∨ D_H &gt; D_th,H)</text>
+  <text x="1204" y="212" font-size="11.2" fill="#1F2937">  ∧ (N_angle &gt; N_th)</text>
+  <text x="1204" y="232" font-size="11.2" fill="#991B1B" font-weight="700">• Deduplicated alert trigger</text>
+
+  <!-- Transitions between States -->
+  <!-- 1 -> 2 -->
+  <line x1="840" y1="152" x2="908" y2="152" stroke="#1F2937" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="874" y="143" font-size="10.2" font-weight="700" fill="#1F2937" text-anchor="middle">Entry</text>
+
+  <!-- 2 -> 1 -->
+  <line x1="912" y1="192" x2="844" y2="192" stroke="#047857" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrow-green)"/>
+  <text x="876" y="208" font-size="9.8" font-weight="600" fill="#065F46" text-anchor="middle">Exit / Clear</text>
+
+  <!-- 2 -> 3 -->
+  <line x1="1130" y1="168" x2="1188" y2="168" stroke="#B91C1C" stroke-width="2" marker-end="url(#arrow-red)"/>
+  <text x="1159" y="159" font-size="10.2" font-weight="700" fill="#991B1B" text-anchor="middle">Eq. (6)</text>
+
+  <!-- 3 -> 1 return loop (pedestrians leave or threshold raised) -->
+  <path d="M 1297 244 L 1297 282 L 737 282 L 737 248" fill="none" stroke="#047857" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arrow-green)"/>
+  <rect x="896" y="272" width="268" height="20" rx="4" fill="#F9FAFB"/>
+  <text x="1030" y="286" font-size="10.8" font-weight="600" fill="#065F46" text-anchor="middle">Subject exits zone or live threshold raised</text>
+
+  <!-- Async Evidence Generation Pipeline below FSM -->
+  <line x1="1338" y1="244" x2="1338" y2="338" stroke="#B91C1C" stroke-width="2" marker-end="url(#arrow-red)"/>
+  <rect x="1272" y="302" width="132" height="18" rx="4" fill="#F9FAFB"/>
+  <text x="1338" y="315" font-size="10.5" font-weight="700" fill="#991B1B" text-anchor="middle">Async Alert Event</text>
+
+  <rect x="640" y="342" width="760" height="176" rx="10" fill="#FFFFFF" stroke="#4B5563" stroke-width="1.5"/>
+  <text x="660" y="370" font-size="13.5" font-weight="700" fill="#111827">Asynchronous Evidence Capture, Persistence &amp; Operator Review</text>
+
+  <!-- 3 sub-cards inside evidence pipeline -->
+  <rect x="660" y="390" width="224" height="106" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.3"/>
+  <text x="772" y="414" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">OpenCV Frame Annotation</text>
+  <text x="674" y="436" font-size="11" fill="#374151">• Red polygon &amp; bounding box</text>
+  <text x="674" y="455" font-size="11" fill="#374151">• Track ID, dwell time &amp; trail</text>
+  <text x="674" y="474" font-size="11" fill="#374151">• JPEG encoding on server</text>
+
+  <line x1="884" y1="443" x2="914" y2="443" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <rect x="918" y="390" width="214" height="106" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.3"/>
+  <text x="1025" y="414" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">Isolated MongoDB Storage</text>
+  <text x="932" y="436" font-size="11" fill="#374151">• Collection: alerts (.jpg)</text>
+  <text x="932" y="455" font-size="11" fill="#374151">• Scoped by owner user_id</text>
+  <text x="932" y="474" font-size="11" fill="#374151">• No full-video storage</text>
+
+  <line x1="1132" y1="443" x2="1162" y2="443" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <rect x="1166" y="390" width="214" height="106" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.3"/>
+  <text x="1273" y="414" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">History &amp; Structured Export</text>
+  <text x="1180" y="436" font-size="11" fill="#374151">• Filter by dwell vs. trajectory</text>
+  <text x="1180" y="455" font-size="11" fill="#374151">• Accessible modal JPEG viewer</text>
+  <text x="1180" y="474" font-size="11" fill="#374151">• Direct .JPG &amp; .JSON export</text>
+</svg>

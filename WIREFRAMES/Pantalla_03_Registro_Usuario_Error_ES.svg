@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Arial, Helvetica, sans-serif">
+<defs>
+  <filter id="badge-shadow" x="-20%" y="-20%" width="150%" height="150%">
+    <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.45" />
+  </filter>
+</defs>
+<rect x="1.5" y="1.5" width="1917" height="1077" fill="#FFFFFF" stroke="#000000" stroke-width="3" />
+<rect x="3" y="3" width="1914" height="46" fill="#FFFFFF" />
+<line x1="3" y1="49" x2="1917" y2="49" stroke="#000000" stroke-width="2" />
+<circle cx="32" cy="26" r="6.5" fill="#FFFFFF" stroke="#000000" stroke-width="2" />
+<circle cx="55" cy="26" r="6.5" fill="#FFFFFF" stroke="#000000" stroke-width="2" />
+<circle cx="78" cy="26" r="6.5" fill="#FFFFFF" stroke="#000000" stroke-width="2" />
+<rect x="410" y="11" width="760" height="30" fill="#FFFFFF" stroke="#444444" stroke-width="1.5" />
+<text x="424" y="26" font-size="20" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">https://vi-vigilancia.app/registro</text>
+<circle cx="1450" cy="26" r="19" fill="#1565C0" />
+<text x="1450" y="26" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">1</text>
+<text x="1478" y="26" font-size="24" font-weight="700" fill="#111111" text-anchor="start" dominant-baseline="central">Pasos del flujo</text>
+<rect x="1686" y="7" width="38" height="38" fill="#B71C1C" rx="4" />
+<text x="1705" y="26" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">1</text>
+<text x="1734" y="26" font-size="24" font-weight="700" fill="#111111" text-anchor="start" dominant-baseline="central">Interconexión</text>
+<rect x="3" y="49" width="1914" height="60" fill="#000000" />
+<text x="36" y="79" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">V.I  |  Sistema de Vigilancia Inteligente</text>
+<rect x="310" y="150" width="1320" height="900" fill="#CCCCCC" />
+<rect x="300" y="140" width="1320" height="900" fill="#FFFFFF" stroke="#000000" stroke-width="3" />
+<rect x="301.5" y="141.5" width="1317" height="80" fill="#EDEDED" />
+<line x1="300" y1="222" x2="1620" y2="222" stroke="#000000" stroke-width="2.5" />
+<text x="960.0" y="181" font-size="34" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">REGISTRO DE USUARIO</text>
+<rect x="364" y="240" width="1192" height="76" fill="#F8F8F8" stroke="#000000" stroke-width="2" />
+<rect x="364" y="240" width="8" height="76" fill="#000000" />
+<text x="390" y="264" font-size="23" font-weight="700" fill="#000000" text-anchor="start" dominant-baseline="central">No se pudo completar el registro de usuario.</text>
+<text x="390" y="294" font-size="21" font-weight="400" fill="#222222" text-anchor="start" dominant-baseline="central">El usuario o correo ya existe, o las contraseñas ingresadas no coinciden.</text>
+<text x="364" y="346" font-size="25" font-weight="700" fill="#000000" text-anchor="start" dominant-baseline="central">Usuario *</text>
+<rect x="364" y="366" width="1192" height="54" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" />
+<text x="384" y="393.0" font-size="24" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">operador_vi</text>
+<text x="364" y="448" font-size="25" font-weight="700" fill="#000000" text-anchor="start" dominant-baseline="central">Correo electrónico *</text>
+<rect x="364" y="468" width="1192" height="54" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" />
+<text x="384" y="495.0" font-size="24" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">operador_vi@espe.edu.ec</text>
+<text x="364" y="550" font-size="25" font-weight="700" fill="#000000" text-anchor="start" dominant-baseline="central">Contraseña *</text>
+<rect x="364" y="570" width="1192" height="54" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" />
+<text x="384" y="597.0" font-size="24" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">••••••••••</text>
+<rect x="1412" y="578" width="128" height="38" fill="#E2E2E2" stroke="#333333" stroke-width="1.5" />
+<text x="1476" y="597.0" font-size="21" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">Mostrar</text>
+<text x="364" y="652" font-size="25" font-weight="700" fill="#000000" text-anchor="start" dominant-baseline="central">Confirmar contraseña *</text>
+<rect x="364" y="672" width="1192" height="54" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" />
+<text x="384" y="699.0" font-size="24" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">•••••••</text>
+<rect x="1412" y="680" width="128" height="38" fill="#E2E2E2" stroke="#333333" stroke-width="1.5" />
+<text x="1476" y="699.0" font-size="21" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">Mostrar</text>
+<rect x="364" y="748" width="1192" height="64" fill="#000000" stroke="#000000" stroke-width="2" /><text x="960.0" y="780.0" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">REGISTRAR USUARIO</text>
+<rect x="730.0" y="828" width="460" height="56" fill="#FFFFFF" stroke="#000000" stroke-width="2" /><text x="960.0" y="856.0" font-size="24" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">Volver al Inicio de Sesión</text>
+<rect x="301.5" y="986" width="1317" height="52.5" fill="#F4F4F4" />
+<line x1="300" y1="986" x2="1620" y2="986" stroke="#999999" stroke-width="1.5" />
+<text x="960.0" y="1013" font-size="21" font-weight="400" fill="#333333" text-anchor="middle" dominant-baseline="central">* Campos obligatorios. Registro directo sin roles jerárquicos; ambas contraseñas deben coincidir.</text>
+<g filter="url(#badge-shadow)"><circle cx="300" cy="140" r="28" fill="#1565C0" stroke="#FFFFFF" stroke-width="4" /><circle cx="300" cy="140" r="30.5" fill="none" stroke="#1565C0" stroke-width="2.5" /><text x="300" y="140" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">1</text></g>
+<g filter="url(#badge-shadow)"><circle cx="1556" cy="244" r="28" fill="#1565C0" stroke="#FFFFFF" stroke-width="4" /><circle cx="1556" cy="244" r="30.5" fill="none" stroke="#1565C0" stroke-width="2.5" /><text x="1556" y="244" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">4</text></g>
+<g filter="url(#badge-shadow)"><circle cx="1564" cy="572" r="28" fill="#1565C0" stroke="#FFFFFF" stroke-width="4" /><circle cx="1564" cy="572" r="30.5" fill="none" stroke="#1565C0" stroke-width="2.5" /><text x="1564" y="572" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">2</text></g>
+<g filter="url(#badge-shadow)"><circle cx="364" cy="758" r="28" fill="#1565C0" stroke="#FFFFFF" stroke-width="4" /><circle cx="364" cy="758" r="30.5" fill="none" stroke="#1565C0" stroke-width="2.5" /><text x="364" y="758" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">3</text></g>
+<g filter="url(#badge-shadow)"><rect x="1525.5" y="727.5" width="61" height="61" rx="7" fill="#B71C1C" /><rect x="1528" y="730" width="56" height="56" rx="5" fill="#B71C1C" stroke="#FFFFFF" stroke-width="4" /><text x="1556" y="758" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">2</text></g>
+<g filter="url(#badge-shadow)"><rect x="1159.5" y="807.5" width="61" height="61" rx="7" fill="#B71C1C" /><rect x="1162.0" y="810" width="56" height="56" rx="5" fill="#B71C1C" stroke="#FFFFFF" stroke-width="4" /><text x="1190.0" y="838" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">1</text></g>
+</svg>

@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1872" height="1312" viewBox="0 0 1872 1312" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#000000" />
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#000000" />
+    </marker>
+    <pattern id="hatch" width="12" height="12" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#D1D5DB" stroke-width="1.6" />
+    </pattern>
+    <filter id="card-shadow" x="-3%" y="-5%" width="106%" height="114%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#111827" flood-opacity="0.06" />
+    </filter>
+  </defs>
+
+  
+  <rect x="0" y="0" width="1872" height="1312" fill="#FFFFFF" />
+
+  
+  <rect x="28" y="24" width="1816" height="534" fill="#F9FAFB" stroke="#000000" stroke-width="1.8" />
+  <rect x="28" y="24" width="1816" height="58" fill="#E5E7EB" stroke="#000000" stroke-width="1.8" />
+  <text x="50" y="61" font-size="23.5" font-weight="700" fill="#111827">(a) Traditional Full-Frame Processing</text>
+
+  
+  <rect x="64" y="110" width="980" height="418" fill="#F3F4F6" stroke="#000000" stroke-width="2" />
+  <rect x="64" y="110" width="980" height="418" fill="url(#hatch)" opacity="0.6" />
+
+  
+  <rect x="84" y="126" width="416" height="38" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" />
+  <text x="292" y="151" font-size="19.5" font-weight="700" fill="#111827" text-anchor="middle">100% Frame Evaluated by Detector</text>
+
+  
+  <polygon points="350,276 740,262 814,474 296,474" fill="#FFFFFF" fill-opacity="0.9" stroke="#000000" stroke-width="2.2" stroke-dasharray="8 5" />
+  <text x="555" y="502" font-size="19" font-weight="700" fill="#374151" text-anchor="middle">Static Post-Filter Zone</text>
+
+  
+  <rect x="136" y="224" width="66" height="154" fill="none" stroke="#000000" stroke-width="2" stroke-dasharray="6 4" />
+  <circle cx="169" cy="247" r="13" fill="#000000" />
+  <rect x="155" y="264" width="28" height="54" fill="#000000" />
+  <line x1="162" y1="318" x2="158" y2="368" stroke="#000000" stroke-width="6" stroke-linecap="square" />
+  <line x1="176" y1="318" x2="180" y2="368" stroke="#000000" stroke-width="6" stroke-linecap="square" />
+  <text x="169" y="210" font-size="18.5" font-weight="700" fill="#374151" text-anchor="middle">Discarded</text>
+
+  
+  <rect x="884" y="210" width="66" height="154" fill="none" stroke="#000000" stroke-width="2" stroke-dasharray="6 4" />
+  <circle cx="917" cy="233" r="13" fill="#000000" />
+  <rect x="903" y="250" width="28" height="54" fill="#000000" />
+  <line x1="910" y1="304" x2="906" y2="354" stroke="#000000" stroke-width="6" stroke-linecap="square" />
+  <line x1="924" y1="304" x2="928" y2="354" stroke="#000000" stroke-width="6" stroke-linecap="square" />
+  <text x="917" y="196" font-size="18.5" font-weight="700" fill="#374151" text-anchor="middle">Discarded</text>
+
+  
+  <rect x="524" y="282" width="66" height="154" fill="none" stroke="#000000" stroke-width="2.4" />
+  <circle cx="557" cy="305" r="13" fill="#000000" />
+  <rect x="543" y="322" width="28" height="54" fill="#000000" />
+  <line x1="550" y1="376" x2="546" y2="426" stroke="#000000" stroke-width="6" stroke-linecap="square" />
+  <line x1="564" y1="376" x2="568" y2="426" stroke="#000000" stroke-width="6" stroke-linecap="square" />
+  <text x="557" y="250" font-size="19" font-weight="700" fill="#111827" text-anchor="middle">Kept (ID #1)</text>
+
+  
+  <line x1="1044" y1="245" x2="1126" y2="245" stroke="#000000" stroke-width="2" marker-end="url(#arrow)" />
+
+  
+  <rect x="1132" y="203" width="676" height="84" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" filter="url(#card-shadow)" />
+  <text x="1470" y="253" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">1. Full-Frame Inference</text>
+
+  <line x1="1470" y1="287" x2="1470" y2="345" stroke="#000000" stroke-width="2" marker-end="url(#arrow)" />
+
+  <rect x="1132" y="351" width="676" height="84" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" filter="url(#card-shadow)" />
+  <text x="1470" y="401" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">2. Post-Detection Polygon Filter</text>
+
+  
+  <rect x="28" y="594" width="1816" height="690" fill="#F9FAFB" stroke="#000000" stroke-width="1.8" />
+  <rect x="28" y="594" width="1816" height="58" fill="#D1D5DB" stroke="#000000" stroke-width="1.8" />
+  <text x="50" y="631" font-size="23.5" font-weight="700" fill="#111827">(b) Proposed Pre-Inference Dynamic Virtual Fence</text>
+
+  
+  <rect x="64" y="680" width="980" height="574" fill="#D1D5DB" stroke="#000000" stroke-width="2" />
+
+  
+  <rect x="84" y="696" width="430" height="38" fill="#F9FAFB" stroke="#000000" stroke-width="1.3" />
+  <text x="299" y="721" font-size="19.5" font-weight="700" fill="#374151" text-anchor="middle">Skipped Background (Zero Inference)</text>
+
+  
+  <rect x="108" y="886" width="66" height="154" fill="none" stroke="#000000" stroke-width="1.8" stroke-dasharray="5 4" />
+  <circle cx="141" cy="909" r="13" fill="#4B5563" />
+  <rect x="127" y="926" width="28" height="54" fill="#4B5563" />
+  <line x1="134" y1="980" x2="130" y2="1030" stroke="#4B5563" stroke-width="6" stroke-linecap="square" />
+  <line x1="148" y1="980" x2="152" y2="1030" stroke="#4B5563" stroke-width="6" stroke-linecap="square" />
+  <text x="141" y="872" font-size="18.5" font-weight="700" fill="#374151" text-anchor="middle">Ignored</text>
+
+  
+  <rect x="218" y="758" width="798" height="474" fill="#FFFFFF" stroke="#000000" stroke-width="2.4" stroke-dasharray="10 6" />
+
+  
+  <polygon points="396,892 824,888 912,1078 862,1168 366,1168" fill="#F3F4F6" stroke="#000000" stroke-width="2.6" />
+
+  
+  <circle cx="396" cy="892" r="6.5" fill="#000000" /><circle cx="396" cy="892" r="2.2" fill="#FFFFFF" />
+  <text x="362" y="882" font-size="19" font-weight="700" fill="#111827">V1</text>
+
+  <circle cx="824" cy="888" r="6.5" fill="#000000" /><circle cx="824" cy="888" r="2.2" fill="#FFFFFF" />
+  <text x="836" y="880" font-size="19" font-weight="700" fill="#111827">V2</text>
+
+  <circle cx="912" cy="1078" r="6.5" fill="#000000" /><circle cx="912" cy="1078" r="2.2" fill="#FFFFFF" />
+  <text x="926" y="1084" font-size="19" font-weight="700" fill="#111827">V3</text>
+
+  <circle cx="862" cy="1168" r="6.5" fill="#000000" /><circle cx="862" cy="1168" r="2.2" fill="#FFFFFF" />
+  <text x="874" y="1194" font-size="19" font-weight="700" fill="#111827">V4</text>
+
+  <circle cx="366" cy="1168" r="6.5" fill="#000000" /><circle cx="366" cy="1168" r="2.2" fill="#FFFFFF" />
+  <text x="332" y="1194" font-size="19" font-weight="700" fill="#111827">V5</text>
+
+  <text x="614" y="1202" font-size="18.5" font-weight="700" fill="#1F2937" text-anchor="middle">Dynamic Polygon (4–6 Vertices)</text>
+
+  
+  <line x1="688" y1="762" x2="688" y2="888" stroke="#000000" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+  <rect x="704" y="807" width="168" height="36" fill="#E5E7EB" stroke="#000000" stroke-width="1.3" />
+  <text x="788" y="831" font-size="18" font-weight="700" fill="#111827" text-anchor="middle">δ_sup ≥ 0.18</text>
+
+  
+  <line x1="222" y1="1134" x2="362" y2="1134" stroke="#000000" stroke-width="1.8" marker-start="url(#arrow-muted)" marker-end="url(#arrow-muted)" />
+  <text x="292" y="1122" font-size="17.5" font-weight="700" fill="#374151" text-anchor="middle">δ = 0.15</text>
+
+  
+  <rect x="472" y="804" width="66" height="154" fill="none" stroke="#000000" stroke-width="2.4" />
+  <circle cx="505" cy="827" r="13" fill="#000000" />
+  <rect x="491" y="844" width="28" height="54" fill="#000000" />
+  <line x1="498" y1="898" x2="494" y2="948" stroke="#000000" stroke-width="6" stroke-linecap="square" />
+  <line x1="512" y1="898" x2="516" y2="948" stroke="#000000" stroke-width="6" stroke-linecap="square" />
+
+  
+  <circle cx="505" cy="958" r="6" fill="#000000" /><circle cx="505" cy="958" r="2.2" fill="#FFFFFF" />
+  <line x1="511" y1="958" x2="964" y2="958" stroke="#000000" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)" />
+  <circle cx="856" cy="958" r="5.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.4" />
+  <text x="472" y="992" font-size="18.5" font-weight="700" fill="#111827">p_feet → K = 1 (Inside)</text>
+
+  
+  <rect x="259" y="934" width="66" height="154" fill="none" stroke="#000000" stroke-width="1.8" stroke-dasharray="5 3" />
+  <circle cx="292" cy="957" r="13" fill="#4B5563" />
+  <rect x="278" y="974" width="28" height="54" fill="#4B5563" />
+  <line x1="285" y1="1028" x2="281" y2="1078" stroke="#4B5563" stroke-width="6" stroke-linecap="square" />
+  <line x1="299" y1="1028" x2="303" y2="1078" stroke="#4B5563" stroke-width="6" stroke-linecap="square" />
+  <circle cx="292" cy="1088" r="4.5" fill="#4B5563" />
+  <text x="292" y="920" font-size="17.5" font-weight="700" fill="#4B5563" text-anchor="middle">K = 0 (Out)</text>
+
+  
+  <line x1="1016" y1="786" x2="1126" y2="754" stroke="#000000" stroke-width="2" marker-end="url(#arrow)" />
+
+  
+  <rect x="1132" y="704" width="676" height="92" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" filter="url(#card-shadow)" />
+  <text x="1470" y="758" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">1. Asymmetric ROI Crop</text>
+
+  <line x1="1470" y1="796" x2="1470" y2="850" stroke="#000000" stroke-width="2" marker-end="url(#arrow)" />
+
+  <rect x="1132" y="856" width="676" height="92" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" filter="url(#card-shadow)" />
+  <text x="1470" y="910" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">2. Dynamic Resolution &amp; Inference</text>
+
+  <line x1="1470" y1="948" x2="1470" y2="1002" stroke="#000000" stroke-width="2" marker-end="url(#arrow)" />
+
+  <rect x="1132" y="1008" width="676" height="92" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" filter="url(#card-shadow)" />
+  <text x="1470" y="1062" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">3. Affine Reprojection &amp; Ray-Casting</text>
+
+  <line x1="1470" y1="1100" x2="1470" y2="1154" stroke="#000000" stroke-width="2" marker-end="url(#arrow)" />
+
+  <rect x="1132" y="1160" width="676" height="94" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" filter="url(#card-shadow)" />
+  <text x="1470" y="1215" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">4. ByteTrack &amp; Loitering Engine</text>
+</svg>

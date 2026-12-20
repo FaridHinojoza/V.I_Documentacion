@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="790" viewBox="0 0 1460 790" font-family="Times New Roman, Liberation Serif, Georgia, serif">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8.8" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+    <path d="M 0 1.4 L 8.8 5 L 0 8.6 L 2.2 5 z" fill="#000000" />
+  </marker>
+</defs>
+<rect x="0" y="0" width="1460" height="790" fill="#FFFFFF" />
+<rect x="52" y="30" width="1356" height="474" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" rx="8" ry="8" />
+<text x="80" y="64" font-size="19" font-weight="700" fill="#000000" text-anchor="start" dominant-baseline="central">«server» Campus Virtual Machine (Ubuntu Server 24 · 12 vCPU, 16 GB RAM)</text>
+<text x="1380" y="64" font-size="19" font-weight="700" fill="#333333" text-anchor="end" dominant-baseline="central">Docker Compose</text>
+<rect x="86" y="100" width="620" height="110" fill="#EAEAEA" stroke="#000000" stroke-width="1.35" rx="6" ry="6" />
+<text x="396.0" y="141.51000000000002" font-size="19" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">«app container» Web API &amp; Access Control</text>
+<text x="396.0" y="168.49" font-size="19" font-weight="400" fill="#222222" text-anchor="middle" dominant-baseline="central">FastAPI service, single-session login and email recovery</text>
+<rect x="754" y="100" width="620" height="110" fill="#F5F5F5" stroke="#000000" stroke-width="1.35" rx="6" ry="6" />
+<text x="1064.0" y="141.51000000000002" font-size="19" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">«app container» Video Stream Handling</text>
+<text x="1064.0" y="168.49" font-size="19" font-weight="400" fill="#222222" text-anchor="middle" dominant-baseline="central">receives live webcam, IP camera feed and MP4 videos</text>
+<rect x="86" y="234" width="620" height="110" fill="#EAEAEA" stroke="#000000" stroke-width="1.35" rx="6" ry="6" />
+<text x="396.0" y="275.51" font-size="19" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">«app container» Dynamic Virtual Fence &amp; Smart Cropping</text>
+<text x="396.0" y="302.49" font-size="19" font-weight="400" fill="#222222" text-anchor="middle" dominant-baseline="central">validates user zone and crops area before detection</text>
+<rect x="754" y="234" width="620" height="110" fill="#F5F5F5" stroke="#000000" stroke-width="1.35" rx="6" ry="6" />
+<text x="1064.0" y="275.51" font-size="19" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">«app container» Alert Snapshots &amp; Report Export</text>
+<text x="1064.0" y="302.49" font-size="19" font-weight="400" fill="#222222" text-anchor="middle" dominant-baseline="central">annotated JPEG evidence, XLSX and JSON files</text>
+<rect x="86" y="368" width="620" height="110" fill="#EAEAEA" stroke="#000000" stroke-width="1.35" rx="6" ry="6" />
+<text x="396.0" y="409.51" font-size="19" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">«app container» Detection, Tracking &amp; Loitering Engine</text>
+<text x="396.0" y="436.49" font-size="19" font-weight="400" fill="#222222" text-anchor="middle" dominant-baseline="central">YOLO11n, ByteTrack and behavior evaluation rules</text>
+<rect x="754" y="368" width="620" height="110" fill="#F5F5F5" stroke="#000000" stroke-width="1.35" rx="6" ry="6" />
+<text x="1064.0" y="409.51" font-size="19" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">«database container» Local MongoDB</text>
+<text x="1064.0" y="436.49" font-size="19" font-weight="400" fill="#222222" text-anchor="middle" dominant-baseline="central">users, alert history and test evaluations</text>
+<rect x="52" y="636" width="560" height="122" fill="#E2E2E2" stroke="#000000" stroke-width="1.5" rx="6" ry="6" />
+<text x="332.0" y="670.02" font-size="19" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">«client» User Web Browser</text>
+<text x="332.0" y="697.0" font-size="19" font-weight="400" fill="#222222" text-anchor="middle" dominant-baseline="central">interactive fence canvas, live controls and alerts view</text>
+<text x="332.0" y="723.98" font-size="19" font-weight="400" fill="#333333" text-anchor="middle" dominant-baseline="central">local session cache</text>
+<rect x="848" y="636" width="560" height="122" fill="#F0F0F0" stroke="#000000" stroke-width="1.5" rx="6" ry="6" />
+<text x="1128.0" y="670.02" font-size="19" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">«video sources» Cameras &amp; Test Files</text>
+<text x="1128.0" y="697.0" font-size="19" font-weight="400" fill="#222222" text-anchor="middle" dominant-baseline="central">local PC webcam, network IP cameras</text>
+<text x="1128.0" y="723.98" font-size="19" font-weight="400" fill="#222222" text-anchor="middle" dominant-baseline="central">and MP4 benchmark videos from public datasets</text>
+<line x1="332.0" y1="508" x2="332.0" y2="632" stroke="#000000" stroke-width="1.8" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+<text x="348.0" y="540" font-size="19" font-weight="700" fill="#000000" text-anchor="start" dominant-baseline="central">HTTP &amp; WebSocket</text>
+<text x="348.0" y="568" font-size="19" font-weight="400" fill="#222222" text-anchor="start" dominant-baseline="central">fence, alerts, reports,</text>
+<text x="348.0" y="594" font-size="19" font-weight="400" fill="#222222" text-anchor="start" dominant-baseline="central">live video and thresholds</text>
+<line x1="844" y1="697.0" x2="616" y2="697.0" stroke="#000000" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="730.0" y="673.0" font-size="19" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">Webcam &amp; MP4</text>
+<text x="730.0" y="721.0" font-size="19" font-weight="400" fill="#222222" text-anchor="middle" dominant-baseline="central">via browser</text>
+<line x1="1128.0" y1="632" x2="1128.0" y2="508" stroke="#000000" stroke-width="1.8" marker-end="url(#arrow)" />
+<text x="1112.0" y="554" font-size="19" font-weight="700" fill="#000000" text-anchor="end" dominant-baseline="central">Direct IP camera stream</text>
+<text x="1112.0" y="582" font-size="19" font-weight="400" fill="#222222" text-anchor="end" dominant-baseline="central">network video (RTSP/TCP)</text>
+</svg>

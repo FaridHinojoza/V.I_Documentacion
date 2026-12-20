@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Arial, Helvetica, sans-serif">
+<defs>
+  <filter id="badge-shadow" x="-20%" y="-20%" width="150%" height="150%">
+    <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.45" />
+  </filter>
+</defs>
+<rect x="1.5" y="1.5" width="1917" height="1077" fill="#FFFFFF" stroke="#000000" stroke-width="3" />
+<rect x="3" y="3" width="1914" height="46" fill="#FFFFFF" />
+<line x1="3" y1="49" x2="1917" y2="49" stroke="#000000" stroke-width="2" />
+<circle cx="32" cy="26" r="6.5" fill="#FFFFFF" stroke="#000000" stroke-width="2" />
+<circle cx="55" cy="26" r="6.5" fill="#FFFFFF" stroke="#000000" stroke-width="2" />
+<circle cx="78" cy="26" r="6.5" fill="#FFFFFF" stroke="#000000" stroke-width="2" />
+<rect x="410" y="11" width="760" height="30" fill="#FFFFFF" stroke="#444444" stroke-width="1.5" />
+<text x="424" y="26" font-size="20" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">https://vi-vigilancia.app/monitoreo</text>
+<circle cx="1450" cy="26" r="19" fill="#1565C0" />
+<text x="1450" y="26" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">1</text>
+<text x="1478" y="26" font-size="24" font-weight="700" fill="#111111" text-anchor="start" dominant-baseline="central">Pasos del flujo</text>
+<rect x="1686" y="7" width="38" height="38" fill="#B71C1C" rx="4" />
+<text x="1705" y="26" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">1</text>
+<text x="1734" y="26" font-size="24" font-weight="700" fill="#111111" text-anchor="start" dominant-baseline="central">Interconexión</text>
+<rect x="3" y="49" width="1914" height="60" fill="#000000" />
+<text x="36" y="79" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="start" dominant-baseline="central">V.I  |  Sistema de Vigilancia Inteligente</text>
+<rect x="1666" y="57" width="218" height="44" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2" />
+<text x="1756" y="79" font-size="22" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">Cerrar Sesión</text>
+<rect x="3" y="109" width="1914" height="62" fill="#FFFFFF" />
+<line x1="3" y1="171" x2="1917" y2="171" stroke="#000000" stroke-width="2" />
+<rect x="34" y="118" width="268" height="44" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" />
+<text x="58" y="140" font-size="22" font-weight="700" fill="#000000" text-anchor="start" dominant-baseline="central">Monitoreo en Vivo</text>
+<rect x="326" y="118" width="268" height="44" fill="#EDEDED" stroke="#999999" stroke-width="1.5" />
+<text x="350" y="140" font-size="22" font-weight="600" fill="#444444" text-anchor="start" dominant-baseline="central">Modo Evaluación</text>
+<rect x="618" y="118" width="296" height="44" fill="#EDEDED" stroke="#999999" stroke-width="1.5" />
+<text x="642" y="140" font-size="22" font-weight="600" fill="#444444" text-anchor="start" dominant-baseline="central">Historial y Reportes</text>
+<rect x="30" y="191" width="1280" height="640" fill="#FFFFFF" stroke="#000000" stroke-width="2" />
+<rect x="31" y="192" width="1278" height="50" fill="#EDEDED" />
+<line x1="30" y1="242" x2="1310" y2="242" stroke="#000000" stroke-width="2" />
+<text x="48" y="217" font-size="22" font-weight="700" fill="#000000" text-anchor="start" dominant-baseline="central">CÁMARA EN TIEMPO REAL</text>
+<rect x="1040" y="199" width="254" height="36" fill="#FFFFFF" stroke="#000000" stroke-width="1.5" />
+<text x="1167" y="217" font-size="20" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">Cámara desconectada</text>
+<rect x="44" y="254" width="1252" height="52" fill="#F2F2F2" stroke="#999999" stroke-width="1.5" />
+<rect x="50" y="260" width="617.0" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="2" />
+<text x="358.5" y="280" font-size="21" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">Cámara Local (PC)</text>
+<text x="981.5" y="280" font-size="21" font-weight="600" fill="#444444" text-anchor="middle" dominant-baseline="central">Enlace RTSP / IP</text>
+<rect x="44" y="318" width="1252" height="501" fill="#F7F7F7" stroke="#888888" stroke-width="1.5" />
+<text x="670.0" y="548.5" font-size="38" font-weight="700" fill="#222222" text-anchor="middle" dominant-baseline="central">Cámara en espera</text>
+<text x="670.0" y="596.5" font-size="24" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">Presione Iniciar Cámara para conectar la transmisión en vivo.</text>
+<rect x="30" y="843" width="1280" height="70" fill="#FFFFFF" stroke="#000000" stroke-width="2" />
+<rect x="42.0" y="852" width="243.2" height="52" fill="#000000" stroke="#000000" stroke-width="2" /><text x="163.6" y="878.0" font-size="19.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">Iniciar Cámara</text>
+<rect x="295.2" y="852" width="243.2" height="52" fill="#E6E6E6" stroke="#999999" stroke-width="1.5" /><text x="416.79999999999995" y="878.0" font-size="19.5" font-weight="700" fill="#666666" text-anchor="middle" dominant-baseline="central">Dibujar Cerco</text>
+<rect x="548.4" y="852" width="243.2" height="52" fill="#E6E6E6" stroke="#999999" stroke-width="1.5" /><text x="670.0" y="878.0" font-size="19.5" font-weight="700" fill="#666666" text-anchor="middle" dominant-baseline="central">Cerrar Cerco</text>
+<rect x="801.5999999999999" y="852" width="243.2" height="52" fill="#E6E6E6" stroke="#999999" stroke-width="1.5" /><text x="923.1999999999999" y="878.0" font-size="19.5" font-weight="700" fill="#666666" text-anchor="middle" dominant-baseline="central">Editar Cerco</text>
+<rect x="1054.8" y="852" width="243.2" height="52" fill="#E6E6E6" stroke="#999999" stroke-width="1.5" /><text x="1176.3999999999999" y="878.0" font-size="19.5" font-weight="700" fill="#666666" text-anchor="middle" dominant-baseline="central">Limpiar Cerco</text>
+<rect x="30" y="925" width="1280" height="135" fill="#FFFFFF" stroke="#000000" stroke-width="2" />
+<line x1="30" y1="992.5" x2="1310" y2="992.5" stroke="#000000" stroke-width="1.5" />
+<line x1="350.0" y1="925" x2="350.0" y2="1060" stroke="#000000" stroke-width="1.5" />
+<line x1="670.0" y1="925" x2="670.0" y2="1060" stroke="#000000" stroke-width="1.5" />
+<line x1="990.0" y1="925" x2="990.0" y2="1060" stroke="#000000" stroke-width="1.5" />
+<text x="190.0" y="945.0" font-size="19" font-weight="600" fill="#222222" text-anchor="middle" dominant-baseline="central">Velocidad</text>
+<text x="190.0" y="973.0" font-size="24" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">-- FPS</text>
+<text x="510.0" y="945.0" font-size="19" font-weight="600" fill="#222222" text-anchor="middle" dominant-baseline="central">Inferencia</text>
+<text x="510.0" y="973.0" font-size="24" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">-- ms</text>
+<text x="830.0" y="945.0" font-size="19" font-weight="600" fill="#222222" text-anchor="middle" dominant-baseline="central">Área Cerco</text>
+<text x="830.0" y="973.0" font-size="24" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">-- %</text>
+<text x="1150.0" y="945.0" font-size="19" font-weight="600" fill="#222222" text-anchor="middle" dominant-baseline="central">CPU</text>
+<text x="1150.0" y="973.0" font-size="24" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">-- %</text>
+<text x="190.0" y="1012.5" font-size="19" font-weight="600" fill="#222222" text-anchor="middle" dominant-baseline="central">RAM</text>
+<text x="190.0" y="1040.5" font-size="24" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">-- MB</text>
+<text x="510.0" y="1012.5" font-size="19" font-weight="600" fill="#222222" text-anchor="middle" dominant-baseline="central">GPU</text>
+<text x="510.0" y="1040.5" font-size="24" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">-- %</text>
+<text x="830.0" y="1012.5" font-size="19" font-weight="600" fill="#222222" text-anchor="middle" dominant-baseline="central">Ancho Banda</text>
+<text x="830.0" y="1040.5" font-size="24" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">-- KB/s</text>
+<text x="1150.0" y="1012.5" font-size="19" font-weight="600" fill="#222222" text-anchor="middle" dominant-baseline="central">Peatones / Alertas</text>
+<text x="1150.0" y="1040.5" font-size="24" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">0 / 0</text>
+<rect x="1330" y="191" width="560" height="350" fill="#FFFFFF" stroke="#000000" stroke-width="2" />
+<rect x="1331" y="192" width="558" height="50" fill="#EDEDED" />
+<line x1="1330" y1="242" x2="1890" y2="242" stroke="#000000" stroke-width="2" />
+<text x="1348" y="217" font-size="22" font-weight="700" fill="#000000" text-anchor="start" dominant-baseline="central">AJUSTE DE UMBRALES</text>
+<text x="1352" y="272" font-size="23" font-weight="700" fill="#000000" text-anchor="start" dominant-baseline="central">Tiempo de permanencia: 15 s</text>
+<rect x="1352" y="298" width="516" height="5" fill="#000000" />
+<rect x="1498" y="288" width="16" height="25" fill="#000000" />
+<text x="1352" y="328" font-size="19" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">5 s</text>
+<text x="1868" y="328" font-size="19" font-weight="400" fill="#444444" text-anchor="end" dominant-baseline="central">60 s</text>
+<text x="1352" y="366" font-size="23" font-weight="700" fill="#000000" text-anchor="start" dominant-baseline="central">Trayectoria recurrente: Media</text>
+<rect x="1352" y="392" width="516" height="5" fill="#000000" />
+<rect x="1602.0" y="382" width="16" height="25" fill="#000000" />
+<text x="1352" y="422" font-size="19" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Baja</text>
+<text x="1610.0" y="422" font-size="19" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">Media</text>
+<text x="1868" y="422" font-size="19" font-weight="400" fill="#444444" text-anchor="end" dominant-baseline="central">Alta</text>
+<rect x="1352" y="448" width="516" height="52" fill="#E6E6E6" stroke="#999999" stroke-width="1.5" /><text x="1610.0" y="474.0" font-size="22" font-weight="700" fill="#666666" text-anchor="middle" dominant-baseline="central">APLICAR UMBRALES</text>
+<rect x="1330" y="555" width="560" height="505" fill="#FFFFFF" stroke="#000000" stroke-width="2" />
+<rect x="1331" y="556" width="558" height="50" fill="#EDEDED" />
+<line x1="1330" y1="606" x2="1890" y2="606" stroke="#000000" stroke-width="2" />
+<text x="1348" y="581" font-size="22" font-weight="700" fill="#000000" text-anchor="start" dominant-baseline="central">ALERTAS EN TIEMPO REAL</text>
+<text x="1610.0" y="815" font-size="28" font-weight="700" fill="#444444" text-anchor="middle" dominant-baseline="central">Sin alertas registradas</text>
+<text x="1610.0" y="855" font-size="22" font-weight="400" fill="#555555" text-anchor="middle" dominant-baseline="central">en la sesión actual.</text>
+<g filter="url(#badge-shadow)"><rect x="1847.5" y="31.5" width="61" height="61" rx="7" fill="#B71C1C" /><rect x="1850" y="34" width="56" height="56" rx="5" fill="#B71C1C" stroke="#FFFFFF" stroke-width="4" /><text x="1878" y="62" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">1</text></g>
+<g filter="url(#badge-shadow)"><rect x="555.5" y="91.5" width="61" height="61" rx="7" fill="#B71C1C" /><rect x="558" y="94" width="56" height="56" rx="5" fill="#B71C1C" stroke="#FFFFFF" stroke-width="4" /><text x="586" y="122" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">2</text></g>
+<g filter="url(#badge-shadow)"><rect x="875.5" y="91.5" width="61" height="61" rx="7" fill="#B71C1C" /><rect x="878" y="94" width="56" height="56" rx="5" fill="#B71C1C" stroke="#FFFFFF" stroke-width="4" /><text x="906" y="122" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">3</text></g>
+<g filter="url(#badge-shadow)"><circle cx="46" cy="262" r="28" fill="#1565C0" stroke="#FFFFFF" stroke-width="4" /><circle cx="46" cy="262" r="30.5" fill="none" stroke="#1565C0" stroke-width="2.5" /><text x="46" y="262" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">2</text></g>
+<g filter="url(#badge-shadow)"><circle cx="84" cy="358" r="28" fill="#1565C0" stroke="#FFFFFF" stroke-width="4" /><circle cx="84" cy="358" r="30.5" fill="none" stroke="#1565C0" stroke-width="2.5" /><text x="84" y="358" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">1</text></g>
+</svg>

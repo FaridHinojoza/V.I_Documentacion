@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1460" viewBox="0 0 2560 1460" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#000000" />
+  </marker>
+  <marker id="arrow-dark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#000000" />
+  </marker>
+  <marker id="arrow-open" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#000000" stroke-width="1.6" />
+  </marker>
+</defs>
+<rect x="0" y="0" width="2560" height="1460" fill="#FFFFFF" />
+<text x="36" y="44" font-size="30" font-weight="700" fill="#000000" text-anchor="start" dominant-baseline="central">Diagrama UML de Clases y Componentes — Sistema V.I</text>
+<text x="36" y="76" font-size="18" font-weight="500" fill="#333333" text-anchor="start" dominant-baseline="central">Estructura modular del backend FastAPI en ejecución CPU y RAM (YOLOv11, ByteTrack, Zhang et al., MongoDB y Excel OOXML)</text>
+<line x1="36" y1="98" x2="2524" y2="98" stroke="#000000" stroke-width="1.5" />
+<rect x="48" y="132" width="640" height="476" fill="#FFFFFF" stroke="#000000" stroke-width="1.9" />
+<rect x="48" y="132" width="640" height="66" fill="#E5E5E5" stroke="#000000" stroke-width="1.9" />
+<text x="368.0" y="153" font-size="14.8" font-weight="400" fill="#222222" text-anchor="middle" dominant-baseline="central" font-style="italic">«Controlador de Acceso»</text>
+<text x="368.0" y="179" font-size="19.5" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">GestorSesionUnica</text>
+<text x="62" y="220" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">- rondasBcrypt: int = 12</text>
+<text x="62" y="244" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">- secretoJwt: String (HS256)</text>
+<text x="62" y="268" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">- servicioSmtp: ServicioSMTP</text>
+<line x1="48" y1="298" x2="688" y2="298" stroke="#000000" stroke-width="1.4" />
+<text x="62" y="320" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ registrarUsuario(usuario, correo, clave): bool</text>
+<text x="62" y="344" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ iniciarSesionUnica(usuario, clave): TokenJWT</text>
+<text x="62" y="368" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ verificarSesionUnicaActiva(token): Usuario</text>
+<text x="62" y="392" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ enviarCodigoRecuperacion(correo): bool</text>
+<text x="62" y="416" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ actualizarContrasena(correo, cod, clave): bool</text>
+<rect x="960" y="132" width="640" height="476" fill="#FFFFFF" stroke="#000000" stroke-width="1.9" />
+<rect x="960" y="132" width="640" height="66" fill="#E5E5E5" stroke="#000000" stroke-width="1.9" />
+<text x="1280.0" y="153" font-size="14.8" font-weight="400" fill="#222222" text-anchor="middle" dominant-baseline="central" font-style="italic">«Geometría en Memoria (4–6 Vértices · EXT-03)»</text>
+<text x="1280.0" y="179" font-size="19.5" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">CercoVirtualEnMemoria</text>
+<text x="974" y="220" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ vertices: List&lt;Punto2D&gt; [4..6]</text>
+<text x="974" y="244" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ AREA_MINIMA_PCT: float = 0.5</text>
+<text x="974" y="268" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ umbralTiempoSeg: float (5..300)</text>
+<text x="974" y="292" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ sensibilidadRuta: String (Baja/Media/Alta)</text>
+<text x="974" y="316" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ estadoActual: EstadoCerco (V/A/R)</text>
+<line x1="960" y1="346" x2="1600" y2="346" stroke="#000000" stroke-width="1.4" />
+<text x="974" y="368" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ validarGeometriaSinCrucesColinealidad(): bool</text>
+<text x="974" y="392" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ calcularAreaShoelace(): float</text>
+<text x="974" y="416" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ obtenerRoiAsimetrico(): RectanguloROI</text>
+<text x="974" y="440" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ contienePuntoRayCasting(x, y): bool</text>
+<text x="974" y="464" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ moverVerticeConReversion(idx, p): bool</text>
+<text x="974" y="488" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ limpiarCercoActual(): void</text>
+<rect x="1872" y="132" width="640" height="476" fill="#FFFFFF" stroke="#000000" stroke-width="1.9" />
+<rect x="1872" y="132" width="640" height="66" fill="#E5E5E5" stroke="#000000" stroke-width="1.9" />
+<text x="2192.0" y="153" font-size="14.8" font-weight="400" fill="#222222" text-anchor="middle" dominant-baseline="central" font-style="italic">«Servicio Comparativo Dual .MP4 (CPU/RAM)»</text>
+<text x="2192.0" y="179" font-size="19.5" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">EvaluadorExperimentalMP4</text>
+<text x="1886" y="220" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ usuarioId: ObjectId</text>
+<text x="1886" y="244" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ nombreVideoMp4: String</text>
+<text x="1886" y="268" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ porcentajeAreaCerco: float</text>
+<text x="1886" y="292" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ metricasComputacionales8: Dict (GPU 0 %)</text>
+<text x="1886" y="316" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ groundTruthDataset: Object</text>
+<text x="1886" y="340" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ metricasDesempeno4: Dict (P, R, F1, Acc)</text>
+<line x1="1872" y1="370" x2="2512" y2="370" stroke="#000000" stroke-width="1.4" />
+<text x="1886" y="392" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ validarArchivoMp4YCabeceraFtyp(archivo): bool</text>
+<text x="1886" y="416" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ ejecutarComparativaDualCPU(cerco): ResultadoEval</text>
+<text x="1886" y="440" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ exportarResultadosJson(evalId): ArchivoJSON</text>
+<rect x="48" y="828" width="530" height="540" fill="#FFFFFF" stroke="#000000" stroke-width="1.9" />
+<rect x="48" y="828" width="530" height="66" fill="#E5E5E5" stroke="#000000" stroke-width="1.9" />
+<text x="313.0" y="849" font-size="14.8" font-weight="400" fill="#222222" text-anchor="middle" dominant-baseline="central" font-style="italic">«Persistencia Local (3 Colecciones)»</text>
+<text x="313.0" y="875" font-size="19.5" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">RepositorioMongoDB</text>
+<text x="62" y="916" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">- uriConexion: String (Docker Compose)</text>
+<text x="62" y="940" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">- colUsuarios: Collection</text>
+<text x="62" y="964" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">- colAlertas: Collection</text>
+<text x="62" y="988" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">- colEvaluaciones: Collection</text>
+<line x1="48" y1="1018" x2="578" y2="1018" stroke="#000000" stroke-width="1.4" />
+<text x="62" y="1040" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ asegurarIndicesUsuarios(): void</text>
+<text x="62" y="1064" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ existeUsuarioOCorreo(usr, correo): bool</text>
+<text x="62" y="1088" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ crearUsuario(datosUsuario): ObjectId</text>
+<text x="62" y="1112" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ validarCredencialesYToken(usr): Doc</text>
+<text x="62" y="1136" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ guardarAlertaAutomatica(alerta, uid): Id</text>
+<text x="62" y="1160" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ guardarEvaluacionYGT(eval, uid): Id</text>
+<text x="62" y="1184" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ consultarAlertas(uid, motivo): List</text>
+<text x="62" y="1208" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ obtenerAlertaPorId(id, uid): Doc</text>
+<rect x="692" y="828" width="530" height="540" fill="#FFFFFF" stroke="#000000" stroke-width="1.9" />
+<rect x="692" y="828" width="530" height="66" fill="#E5E5E5" stroke="#000000" stroke-width="1.9" />
+<text x="957.0" y="849" font-size="14.8" font-weight="400" fill="#222222" text-anchor="middle" dominant-baseline="central" font-style="italic">«Exportación Nativa OOXML y .JSON»</text>
+<text x="957.0" y="875" font-size="19.5" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">ExportadorReportes</text>
+<text x="706" y="916" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">- repositorio: RepositorioMongoDB</text>
+<text x="706" y="940" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">- generadorXlsx: GeneradorXLSX</text>
+<text x="706" y="964" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">- formatoHistorial: String = .xlsx</text>
+<line x1="692" y1="994" x2="1222" y2="994" stroke="#000000" stroke-width="1.4" />
+<text x="706" y="1016" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ exportarHistorialXlsx(uid, motivo): Bytes</text>
+<text x="706" y="1040" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ generarLibroOoxmlZipfile(filas): Bytes</text>
+<text x="706" y="1064" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ exportarEvaluacionJson(uid): Bytes</text>
+<text x="706" y="1088" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ sanitizarColumnasOperador(filas): List</text>
+<rect x="1336" y="828" width="530" height="540" fill="#FFFFFF" stroke="#000000" stroke-width="1.9" />
+<rect x="1336" y="828" width="530" height="66" fill="#E5E5E5" stroke="#000000" stroke-width="1.9" />
+<text x="1601.0" y="849" font-size="14.8" font-weight="400" fill="#222222" text-anchor="middle" dominant-baseline="central" font-style="italic">«Pipeline IA en CPU y RAM (RNF-01)»</text>
+<text x="1601.0" y="875" font-size="19.5" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">MotorVisionYMerodeo</text>
+<text x="1350" y="916" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">- detectorYolo: DetectorYOLOCPU (yolo11n)</text>
+<text x="1350" y="940" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">- rastreador: RastreadorByteTrack (8D)</text>
+<text x="1350" y="964" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">- capturadorRtsp: CapturadorRTSP (TCP)</text>
+<text x="1350" y="988" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">- analizadorZhang: AnalizadorTrayectoria</text>
+<text x="1350" y="1012" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">- evaluador: EvaluadorMerodeo</text>
+<text x="1350" y="1036" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">- telemetria: MonitorTelemetriaProceso</text>
+<line x1="1336" y1="1066" x2="1866" y2="1066" stroke="#000000" stroke-width="1.4" />
+<text x="1350" y="1088" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ procesarFotogramaCPU(frame, cerco): Est</text>
+<text x="1350" y="1112" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ calcularImgSzDinamico(roi): int [160..640]</text>
+<text x="1350" y="1136" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ medirOchoMetricasCPU(): Telemetria8</text>
+<text x="1350" y="1160" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ evaluarMerodeoZhang(pista, umb): Nivel</text>
+<text x="1350" y="1184" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ actualizarUmbralesEnVivo(t, sens): void</text>
+<rect x="1980" y="828" width="530" height="540" fill="#FFFFFF" stroke="#000000" stroke-width="1.9" />
+<rect x="1980" y="828" width="530" height="66" fill="#E5E5E5" stroke="#000000" stroke-width="1.9" />
+<text x="2245.0" y="849" font-size="14.8" font-weight="400" fill="#222222" text-anchor="middle" dominant-baseline="central" font-style="italic">«Entidad de Dominio y Evidencia»</text>
+<text x="2245.0" y="875" font-size="19.5" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">EventoAlertaMerodeo</text>
+<text x="1994" y="916" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ idEvento: ObjectId</text>
+<text x="1994" y="940" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ usuarioId: ObjectId</text>
+<text x="1994" y="964" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ trackId: int (ByteTrack)</text>
+<text x="1994" y="988" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ motivoAlerta: String (Tiempo/Recorrido)</text>
+<text x="1994" y="1012" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ tiempoEstanciaSeg: float</text>
+<text x="1994" y="1036" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ puntajeAngularZhang: int</text>
+<text x="1994" y="1060" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ capturaJpgBase64: String</text>
+<text x="1994" y="1084" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ groundTruthAlerta: Object</text>
+<text x="1994" y="1108" font-size="14.5" font-weight="400" fill="#111111" text-anchor="start" dominant-baseline="central">+ fechaEvento: DateTime</text>
+<line x1="1980" y1="1138" x2="2510" y2="1138" stroke="#000000" stroke-width="1.4" />
+<text x="1994" y="1160" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ anotarYComprimirJpgCPU(frame): String</text>
+<text x="1994" y="1184" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ obtenerNombreArchivoJpg(): String</text>
+<text x="1994" y="1208" font-size="14.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">+ obtenerDatosVisorModal(): Dict</text>
+<line x1="248" y1="608" x2="248" y2="828" stroke="#000000" stroke-width="2" marker-end="url(#arrow-dark)" />
+<rect x="146.0" y="670.0" width="204" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" /><text x="248" y="684" font-size="14" font-weight="600" fill="#000000" text-anchor="middle" dominant-baseline="central">consulta / registra (1)</text>
+<line x1="1872" y1="362" x2="1600" y2="362" stroke="#000000" stroke-width="2" marker-end="url(#arrow-dark)" />
+<rect x="1698.0" y="316.0" width="76" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" /><text x="1736.0" y="330" font-size="14" font-weight="600" fill="#000000" text-anchor="middle" dominant-baseline="central">usa (1)</text>
+<path d="M 1506 828 L 1506 668 L 1280.0 668 L 1280.0 608" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrow-dark)" />
+<rect x="1311.5" y="654.0" width="157" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" /><text x="1390" y="668" font-size="14" font-weight="600" fill="#000000" text-anchor="middle" dominant-baseline="central">usa en sesión (1)</text>
+<path d="M 2012 608 L 2012 718 L 1756 718 L 1756 828" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrow-dark)" />
+<rect x="1788.5" y="704.0" width="243" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" /><text x="1910" y="718" font-size="14" font-weight="600" fill="#000000" text-anchor="middle" dominant-baseline="central">ejecuta comparativa dual (1)</text>
+<path d="M 2222 608 L 2222 774 L 498 774 L 498 828" fill="none" stroke="#000000" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrow)" />
+<rect x="799.5" y="760.0" width="321" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" /><text x="960" y="774" font-size="14" font-weight="600" fill="#000000" text-anchor="middle" dominant-baseline="central">persiste evaluación y Ground Truth (1)</text>
+<line x1="692" y1="1088" x2="578" y2="1088" stroke="#000000" stroke-width="2" marker-end="url(#arrow-dark)" />
+<rect x="597.0" y="1038.0" width="76" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" /><text x="635.0" y="1052" font-size="13.5" font-weight="600" fill="#000000" text-anchor="middle" dominant-baseline="central">lee (1)</text>
+<path d="M 1416 1368 L 1416 1412 L 313.0 1412 L 313.0 1368" fill="none" stroke="#000000" stroke-width="1.9" marker-end="url(#arrow-dark)" />
+<rect x="729.0" y="1398.0" width="282" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" /><text x="870" y="1412" font-size="14" font-weight="600" fill="#000000" text-anchor="middle" dominant-baseline="central">guarda alerta .JPG automática (1)</text>
+<line x1="1866" y1="1088" x2="1980" y2="1088" stroke="#000000" stroke-width="2" marker-end="url(#arrow-dark)" />
+<rect x="1870.0" y="1038.0" width="106" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" /><text x="1923.0" y="1052" font-size="13" font-weight="600" fill="#000000" text-anchor="middle" dominant-baseline="central">genera (0..*)</text>
+</svg>

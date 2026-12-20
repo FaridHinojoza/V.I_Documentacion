@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2060" height="1120" viewBox="0 0 2060 1120" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#000000" />
+  </marker>
+  <marker id="arrow-dark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#000000" />
+  </marker>
+  <marker id="arrow-open" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#000000" stroke-width="1.6" />
+  </marker>
+</defs>
+<rect x="0" y="0" width="2060" height="1120" fill="#FFFFFF" />
+<text x="36" y="44" font-size="30" font-weight="700" fill="#000000" text-anchor="start" dominant-baseline="central">Diagrama UML de Máquina de Estados — Ciclo de Vida del Cerco y Niveles de Alerta</text>
+<text x="36" y="76" font-size="18" font-weight="500" fill="#333333" text-anchor="start" dominant-baseline="central">Transiciones en memoria de sesión con prevención geométrica (EXT-03), redundancia WCAG 2.1 AA y criterio Zhang et al. (2023)</text>
+<line x1="36" y1="98" x2="2024" y2="98" stroke="#000000" stroke-width="1.5" />
+<circle cx="86" cy="306" r="22" fill="#000000" />
+<line x1="108" y1="306" x2="168" y2="306" stroke="#000000" stroke-width="2.4" marker-end="url(#arrow-dark)" />
+<rect x="168" y="152" width="446" height="310" fill="#FFFFFF" stroke="#000000" stroke-width="2.2" />
+<rect x="168" y="152" width="446" height="54" fill="#E5E5E5" stroke="#000000" stroke-width="2.2" />
+<text x="391.0" y="179" font-size="18.5" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">1. LIENZO SIN CERCO ACTIVO</text>
+<text x="188" y="236" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">• Exige trazar cerco manual (puntero o</text>
+<text x="188" y="269" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">  teclado) sin cercos guardados en BD.</text>
+<text x="188" y="302" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">• Rango estricto: 4 a 6 vértices.</text>
+<text x="188" y="335" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">• Bloquea polígonos colineales, con</text>
+<text x="188" y="368" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">  aristas cruzadas o área &lt; 0.5 %.</text>
+<text x="188" y="401" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">• Vigilancia en espera de cierre válido.</text>
+<rect x="824" y="152" width="470" height="310" fill="#F7F7F7" stroke="#000000" stroke-width="2.2" />
+<rect x="824" y="152" width="470" height="54" fill="#CCCCCC" stroke="#000000" stroke-width="2.2" />
+<text x="1059.0" y="179" font-size="18.5" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">2. ESTADO NORMAL (VERDE)</text>
+<text x="844" y="236" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">• Polígono válido activo en memoria</text>
+<text x="844" y="269" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">  con área Shoelace en vivo (≥ 0.5 %).</text>
+<text x="844" y="302" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">• Zona despejada o sin peatones dentro.</text>
+<text x="844" y="335" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">• Edición de vértices (puntero/teclado)</text>
+<text x="844" y="368" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">  con reversión automática si degenera.</text>
+<text x="844" y="401" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">• Estilo WCAG: trazo sólido (Verde).</text>
+<rect x="1504" y="152" width="512" height="310" fill="#F2F2F2" stroke="#000000" stroke-width="2.2" />
+<rect x="1504" y="152" width="512" height="54" fill="#555555" stroke="#000000" stroke-width="2.2" />
+<text x="1760.0" y="179" font-size="18.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">3. EN OBSERVACIÓN (AMARILLO)</text>
+<text x="1524" y="236" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">• Peatón detectado con YOLOv11 (CPU) y</text>
+<text x="1524" y="269" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">  seguido con ByteTrack estándar.</text>
+<text x="1524" y="302" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">• Conteo T_total (tol. 3 s) y análisis</text>
+<text x="1524" y="335" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">  Zhang et al.: deadband, D_W/D_H, ∠N_angle.</text>
+<text x="1524" y="368" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">• Redundancia WCAG: trazo discontinuo,</text>
+<text x="1524" y="401" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">  etiqueta textual y color Amarillo.</text>
+<rect x="824" y="646" width="1192" height="422" fill="#EAEAEA" stroke="#000000" stroke-width="2.2" />
+<rect x="824" y="646" width="1192" height="54" fill="#1A1A1A" stroke="#000000" stroke-width="2.2" />
+<text x="1420.0" y="673" font-size="18.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">4. ESTADO DE ALERTA CONFIRMADA (ROJO)</text>
+<text x="844" y="730" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">• Condición cumplida: Tiempo en zona excedido (T_total ≥ 5–300 s) o Recorrido repetitivo según</text>
+<text x="844" y="763" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">  Zhang et al. (2023): ((D_W &gt; D_th_W o D_H &gt; D_th_H) y N_angle &gt; N_th).</text>
+<text x="844" y="796" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">• Acción 1: Cambia a Rojo con redundancia WCAG (trazo grueso, halo oscuro y etiquetas) y emite aviso sonoro Web Audio.</text>
+<text x="844" y="829" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">• Acción 2: Captura y anota en CPU la fotografía .JPG del instante exacto de la infracción.</text>
+<text x="844" y="862" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">• Acción 3: Guarda automáticamente alerta, fotografía .JPG y datos de Ground Truth en MongoDB local por usuario_id.</text>
+<text x="844" y="895" font-size="16.5" font-weight="400" fill="#000000" text-anchor="start" dominant-baseline="central">• Acción 4: Actualiza píldora de alertas y publica tarjeta lateral con [ Ver Captura ] para el visor modal.</text>
+<line x1="614" y1="250" x2="824" y2="250" stroke="#000000" stroke-width="2.2" marker-end="url(#arrow-dark)" />
+<text x="719" y="212" font-size="15.5" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">Cerrar polígono válido</text>
+<text x="719" y="232" font-size="14.5" font-weight="400" fill="#333333" text-anchor="middle" dominant-baseline="central">(4–6 vért., ≥ 0.5 %)</text>
+<line x1="824" y1="370" x2="614" y2="370" stroke="#000000" stroke-width="2.2" marker-end="url(#arrow-dark)" />
+<text x="719" y="398" font-size="15" font-weight="600" fill="#000000" text-anchor="middle" dominant-baseline="central">Botón [ Limpiar Cerco ]</text>
+<line x1="1294" y1="250" x2="1504" y2="250" stroke="#000000" stroke-width="2.2" marker-end="url(#arrow-dark)" />
+<text x="1399" y="212" font-size="15.5" font-weight="700" fill="#000000" text-anchor="middle" dominant-baseline="central">Peatón ingresa</text>
+<text x="1399" y="232" font-size="14.5" font-weight="400" fill="#333333" text-anchor="middle" dominant-baseline="central">(Ray-Casting)</text>
+<line x1="1504" y1="370" x2="1294" y2="370" stroke="#000000" stroke-width="2.2" marker-end="url(#arrow-dark)" />
+<text x="1399" y="398" font-size="15" font-weight="600" fill="#000000" text-anchor="middle" dominant-baseline="central">Se retira antes</text>
+<text x="1399" y="418" font-size="15" font-weight="600" fill="#000000" text-anchor="middle" dominant-baseline="central">del umbral</text>
+<line x1="1750" y1="462" x2="1750" y2="646" stroke="#000000" stroke-width="2.6" marker-end="url(#arrow-dark)" />
+<text x="1770" y="536" font-size="16" font-weight="700" fill="#000000" text-anchor="start" dominant-baseline="central">Tiempo en zona excedido</text>
+<text x="1770" y="562" font-size="16" font-weight="700" fill="#000000" text-anchor="start" dominant-baseline="central">o Recorrido repetitivo</text>
+<line x1="1058" y1="646" x2="1058" y2="462" stroke="#000000" stroke-width="2.4" marker-end="url(#arrow-dark)" />
+<text x="1036" y="536" font-size="16" font-weight="700" fill="#000000" text-anchor="end" dominant-baseline="central">Peatón abandona la zona o</text>
+<text x="1036" y="562" font-size="16" font-weight="700" fill="#000000" text-anchor="end" dominant-baseline="central">umbral elevado en vivo (Verde)</text>
+<path d="M 824 856 L 391 856 L 391 462" fill="none" stroke="#000000" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow)" />
+<rect x="496.5" y="842.0" width="223" height="28" fill="#FFFFFF" stroke="#000000" stroke-width="1.3" /><text x="608" y="856" font-size="15.5" font-weight="600" fill="#000000" text-anchor="middle" dominant-baseline="central">Botón [ Limpiar Cerco ]</text>
+</svg>

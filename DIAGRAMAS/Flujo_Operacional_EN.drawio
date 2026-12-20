@@ -1,0 +1,76 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="hQO9Zg8ulgdXorZgb9ya">
+    <mxGraphModel dx="2786" dy="1336" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="s1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontFamily=Times New Roman;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;fontStyle=0" value="&lt;span&gt;1. Receive Video&lt;/span&gt;" vertex="1">
+          <mxGeometry height="150" width="362" x="78" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontFamily=Times New Roman;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;fontStyle=0" value="&lt;span&gt;2. Draw Dynamic Fence&lt;/span&gt;" vertex="1">
+          <mxGeometry height="150" width="362" x="492" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontFamily=Times New Roman;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;fontStyle=0" value="&lt;span&gt;3. Crop Active Zone&lt;/span&gt;" vertex="1">
+          <mxGeometry height="150" width="362" x="906" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontFamily=Times New Roman;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;fontStyle=0" value="&lt;span&gt;4. Detect &amp;amp; Follow People&lt;/span&gt;" vertex="1">
+          <mxGeometry height="150" width="362" x="1320" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontFamily=Times New Roman;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;fontStyle=0" value="&lt;span&gt;5. Apply Live Thresholds&lt;/span&gt;" vertex="1">
+          <mxGeometry height="150" width="362" x="1320" y="282" as="geometry" />
+        </mxCell>
+        <mxCell id="s6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontFamily=Times New Roman;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;fontStyle=0" value="&lt;span&gt;6. Measure Behavior&lt;/span&gt;" vertex="1">
+          <mxGeometry height="150" width="362" x="906" y="282" as="geometry" />
+        </mxCell>
+        <mxCell id="s7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;fontFamily=Times New Roman;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;fontStyle=0" value="&lt;span&gt;7. Classify Loitering&lt;/span&gt;" vertex="1">
+          <mxGeometry height="150" width="362" x="492" y="282" as="geometry" />
+        </mxCell>
+        <mxCell id="s8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#E6E6E6;strokeColor=#000000;strokeWidth=2;fontFamily=Times New Roman;fontSize=30;fontColor=#000000;align=center;verticalAlign=middle;fontStyle=0" value="&lt;span&gt;8. Final State &amp;amp; Alert&lt;/span&gt;" vertex="1">
+          <mxGeometry height="150" width="362" x="78" y="282" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#F7F7F7;strokeColor=#000000;strokeWidth=2;dashed=1;dashPattern=7 5;fontFamily=Times New Roman;fontSize=30;fontColor=#111111;align=left;verticalAlign=middle;spacingLeft=22;spacingRight=20;fontStyle=0" value="&lt;b&gt;• &lt;span&gt;Dynamic fence adjustments (Step 2):&lt;/span&gt;&lt;/b&gt;&amp;nbsp;Invalid or tiny zones (&amp;lt; 0.5%) are blocked.&lt;br&gt;&lt;br&gt;&lt;b&gt;• Brief disappearance tolerance (Step 6):&lt;/b&gt; Temporary disappearances of a tracked person for up to 3 s are tolerated; if exceeded, the stay timer resets." vertex="1">
+          <mxGeometry height="194" width="1604" x="78" y="486" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="s1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;fontSize=30;fontStyle=0" target="s2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="1" source="s2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;fontSize=30;fontStyle=0" target="s3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e34" edge="1" parent="1" source="s3" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;fontSize=30;fontStyle=0" target="s4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e45" edge="1" parent="1" source="s4" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;fontSize=30;fontStyle=0" target="s5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e56" edge="1" parent="1" source="s5" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;fontSize=30;fontStyle=0" target="s6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e67" edge="1" parent="1" source="s6" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;fontSize=30;fontStyle=0" target="s7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e78" edge="1" parent="1" source="s7" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#000000;strokeWidth=2;endArrow=block;endFill=1;fontSize=30;fontStyle=0" target="s8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" edge="1" parent="1" style="edgeStyle=none;html=1;strokeColor=#000000;strokeWidth=2;dashed=1;dashPattern=6 4;endArrow=block;endFill=1;fontSize=30;fontStyle=0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1087" y="486" as="sourcePoint" />
+            <mxPoint x="1087" y="432" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n2" edge="1" parent="1" source="note" style="html=1;strokeColor=#000000;strokeWidth=2;dashed=1;dashPattern=6 4;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=30;fontStyle=0">
+          <mxGeometry relative="1" x="0.7004" as="geometry">
+            <Array as="points">
+              <mxPoint x="1730" y="583" />
+              <mxPoint x="1730" y="300" />
+              <mxPoint x="1730" y="20" />
+              <mxPoint x="673" y="20" />
+            </Array>
+            <mxPoint x="-30" y="610" as="sourcePoint" />
+            <mxPoint x="673" y="68" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

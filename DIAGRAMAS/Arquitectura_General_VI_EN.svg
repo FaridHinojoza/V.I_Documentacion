@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2188" height="1245" viewBox="0 38 2188 1245" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#000000" />
+    </marker>
+    <marker id="arrow-dark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#000000" />
+    </marker>
+    <filter id="card-shadow" x="-3%" y="-5%" width="106%" height="114%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#111827" flood-opacity="0.06" />
+    </filter>
+  </defs>
+
+  
+  <rect x="0" y="38" width="2188" height="1245" fill="#FFFFFF" />
+
+  
+  <rect x="24" y="54" width="706" height="174" fill="#FFFFFF" stroke="#000000" stroke-width="1.5" stroke-dasharray="6 4" />
+  <text x="44" y="84" font-size="23" font-weight="700" fill="#374151">Frontend · Web Client</text>
+
+  
+  <rect x="44" y="107" width="666" height="94" fill="#F3F4F6" stroke="#000000" stroke-width="1.4" filter="url(#card-shadow)" />
+  <rect x="58" y="124" width="110" height="60" fill="#FFFFFF" stroke="#000000" stroke-width="1" />
+    <g transform="translate(64,138) scale(0.058)">
+      <path fill="#E34F26" d="M71 460L30 0h451l-41 460-185 52" />
+      <path fill="#EF652A" d="M256 472l149-41 35-394H256" />
+      <path fill="#EBEBEB" d="M256 208h-75l-5-58h80V94H114l1 15 14 156h127zm0 147h-1l-63-17-4-45h-56l7 89 116 32h1z" />
+      <path fill="#FFFFFF" d="M255 208v57h70l-7 73-63 17v59l116-32 1-10 13-149 2-15h-16zm0-114v56h137l1-12 3-29 1-15z" />
+    </g>
+    <g transform="translate(96,138) scale(0.058)">
+      <path fill="#1572B6" d="M71 460L30 0h451l-41 460-185 52" />
+      <path fill="#33A9DC" d="M256 472l149-41 35-394H256" />
+      <path fill="#EBEBEB" d="M256 94H114l5 56h137V94zm0 114h-80l5 57h75v-57zm0 147l-1 0-63-17-4-45h-56l7 89 116 32h1v-59z" />
+      <path fill="#FFFFFF" d="M256 94v56h82l-5 58h-77v57h72l-7 73-65 17v59l116-32 1-10 13-149 2-15 11-114H256z" />
+    </g>
+    <g transform="translate(129,139) scale(0.84)">
+      <rect x="0" y="0" width="32" height="32" fill="#F7DF1E" />
+      <path d="M9.6 25.4l2.4-1.5c.5.8.9 1.5 1.9 1.5 1 0 1.6-.4 1.6-1.9V13.4h3v10.2c0 3.1-1.8 4.5-4.4 4.5-2.4 0-3.8-1.2-4.5-2.7zm10.6-.3l2.4-1.4c.6 1 1.4 1.8 2.9 1.8 1.2 0 2-.6 2-1.4 0-1-.8-1.4-2.1-1.9l-.7-.3c-2.1-.9-3.5-2-3.5-4.4 0-2.2 1.7-3.9 4.3-3.9 1.9 0 3.2.6 4.2 2.4l-2.3 1.5c-.5-.9-1.1-1.3-1.9-1.3-.9 0-1.4.6-1.4 1.3 0 .9.6 1.3 1.9 1.8l.7.3c2.5 1.1 3.9 2.1 3.9 4.6 0 2.6-2.1 4.1-4.8 4.1-2.7 0-4.5-1.3-5.3-3z" fill="#111827" />
+    </g>
+  <text x="186" y="144" font-size="25" font-weight="700" fill="#111827">Web Application &amp; Interactive Canvas</text>
+  <text x="186" y="180" font-size="21.5" font-weight="600" fill="#4B5563">HTML5 · Tailwind CSS · JavaScript ES6</text>
+
+  
+  <rect x="1584" y="102" width="580" height="104" fill="#F3F4F6" stroke="#000000" stroke-width="1.3" filter="url(#card-shadow)" />
+  <rect x="1600" y="126" width="54" height="54" fill="#FFFFFF" stroke="#000000" stroke-width="1" />
+    <g transform="translate(1611,137) scale(0.5)" fill="#111827" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+      <path d="M12.853,23.384c-1.04,-0.332 -3.315,-0.827 -5.158,0.404c-1.427,0.953 -2.714,2.987 -2.718,7.212l-0.977,0c-0.552,0 -1,0.448 -1,1l0,17c0,0.552 0.448,1 1,1l2,0c0.796,0 1.559,-0.316 2.121,-0.879c0.563,-0.562 0.879,-1.325 0.879,-2.121l-0,-3.5l4.5,-0c0.944,-0 1.788,-0.437 2.337,-1.12c0.052,-0.035 0.101,-0.076 0.147,-0.122l11.053,-11.053l17.767,4.761c0.533,0.143 1.081,-0.174 1.224,-0.707l0.425,-1.584l3.477,0.931c1.601,0.429 3.246,-0.52 3.674,-2.121c0,0 1.117,-4.166 1.117,-4.166c-0,-0 4.128,-3.846 4.128,-3.846c-0,0 -0,0 -0,0c0.534,-0.498 0.757,-1.247 0.58,-1.955c-0.176,-0.709 -0.723,-1.267 -1.429,-1.456l-42.995,-11.549c-0.512,-0.138 -1.058,-0.066 -1.518,0.199c-0.46,0.265 -0.795,0.702 -0.932,1.214l-2.475,9.234c-0.142,0.534 0.174,1.082 0.707,1.225l2.463,0.66l-0.397,1.339Zm-3.853,16.116l-0,2l1.671,0c-0.111,-0.313 -0.171,-0.649 -0.171,-1c0,-0.351 0.06,-0.687 0.171,-1c-0,-0 -1.671,-0 -1.671,-0Zm4.5,0c0.552,0 1,0.448 1,1c0,0.552 -0.448,1 -1,1c-0.552,0 -1,-0.448 -1,-1c0,-0.552 0.448,-1 1,-1Zm-1.211,-14.213c-0.64,-0.239 -2.217,-0.681 -3.484,0.165c-1.111,0.742 -1.866,2.403 -1.829,5.711c0.427,0.147 0.82,0.39 1.145,0.716c0.563,0.562 0.879,1.325 0.879,2.121l-0,3.5l3.257,0l8.088,-8.088l-7.604,-2.037c-0.26,-0.07 -0.482,-0.242 -0.614,-0.477c-0.131,-0.236 -0.162,-0.514 -0.086,-0.773l0.248,-0.838Zm2.893,-2.724l-0.932,3.146c0,-0 30.105,8.066 30.105,8.066l1.874,-6.993l-2.9,-0.777l-2.527,2.85c-0.251,0.283 -0.641,0.401 -1.007,0.303l-24.613,-6.595Zm37.422,5.927l-0.931,3.477c-0.143,0.534 -0.692,0.851 -1.225,0.708l-3.478,-0.932l1.191,-4.444l4.443,1.191Zm-24.549,-10.346c0.704,0.188 1.122,0.913 0.934,1.616c-0.189,0.704 -0.913,1.122 -1.617,0.934c-0.704,-0.189 -1.122,-0.913 -0.933,-1.617c0.188,-0.704 0.912,-1.122 1.616,-0.933Zm-5.1,-1.367c0.704,0.189 1.122,0.913 0.933,1.617c-0.188,0.703 -0.913,1.122 -1.616,0.933c-0.704,-0.188 -1.122,-0.913 -0.934,-1.617c0.189,-0.703 0.913,-1.122 1.617,-0.933Zm-5.1,-1.367c0.704,0.189 1.122,0.913 0.933,1.617c-0.188,0.704 -0.913,1.122 -1.616,0.934c-0.704,-0.189 -1.122,-0.913 -0.934,-1.617c0.189,-0.704 0.913,-1.122 1.617,-0.934Z" />
+    </g>
+  <text x="1670" y="144" font-size="24" font-weight="700" fill="#111827">Video Sources</text>
+  <text x="1670" y="180" font-size="20.2" font-weight="600" fill="#4B5563">WebRTC Live · RTSP/TCP IP · Benchmark Dataset</text>
+
+  
+  <line x1="1584" y1="158" x2="715" y2="158" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow-dark)" />
+  <rect x="965" y="124" width="364" height="30" fill="#FFFFFF" />
+  <text x="1147" y="146" font-size="19.8" font-weight="600" fill="#1F2937" text-anchor="middle">Provides WebRTC feed or MP4 file</text>
+
+  
+  <rect x="24" y="318" width="2140" height="946" fill="#FFFFFF" stroke="#000000" stroke-width="1.8" />
+    <g transform="translate(44,329) scale(1.0)" fill="#111827">
+      <path d="M15,17a1,1,0,1,0,1,1A1,1,0,0,0,15,17ZM9,17H6a1,1,0,0,0,0,2H9a1,1,0,0,0,0-2Zm9,0a1,1,0,1,0,1,1A1,1,0,0,0,18,17Zm-3-6a1,1,0,1,0,1,1A1,1,0,0,0,15,11ZM9,11H6a1,1,0,0,0,0,2H9a1,1,0,0,0,0-2Zm9-6a1,1,0,1,0,1,1A1,1,0,0,0,18,5Zm0,6a1,1,0,1,0,1,1A1,1,0,0,0,18,11Zm4-6a3,3,0,0,0-3-3H5A3,3,0,0,0,2,5V7a3,3,0,0,0,.78,2A3,3,0,0,0,2,11v2a3,3,0,0,0,.78,2A3,3,0,0,0,2,17v2a3,3,0,0,0,3,3H19a3,3,0,0,0,3-3V17a3,3,0,0,0-.78-2A3,3,0,0,0,22,13V11a3,3,0,0,0-.78-2A3,3,0,0,0,22,7ZM20,19a1,1,0,0,1-1,1H5a1,1,0,0,1-1-1V17a1,1,0,0,1,1-1H19a1,1,0,0,1,1,1Zm0-6a1,1,0,0,1-1,1H5a1,1,0,0,1-1-1V11a1,1,0,0,1,1-1H19a1,1,0,0,1,1,1Zm0-6a1,1,0,0,1-1,1H5A1,1,0,0,1,4,7V5A1,1,0,0,1,5,4H19a1,1,0,0,1,1,1ZM15,5a1,1,0,1,0,1,1A1,1,0,0,0,15,5ZM9,5H6A1,1,0,0,0,6,7H9A1,1,0,0,0,9,5Z" />
+    </g>
+  <text x="76" y="350" font-size="23.5" font-weight="700" fill="#111827">Campus Server</text>
+
+  
+  <rect x="44" y="373" width="2100" height="871" fill="#F9FAFB" stroke="#000000" stroke-width="1.5" />
+    <g transform="translate(64,385) scale(0.9)">
+      <circle cx="16" cy="16" r="14.5" fill="#E95420" />
+      <circle cx="16" cy="16" r="6.5" fill="none" stroke="#FFFFFF" stroke-width="2.8" />
+      <circle cx="23.5" cy="16" r="2.3" fill="#FFFFFF" stroke="#E95420" stroke-width="1.2" />
+      <circle cx="12.2" cy="9.5" r="2.3" fill="#FFFFFF" stroke="#E95420" stroke-width="1.2" />
+      <circle cx="12.2" cy="22.5" r="2.3" fill="#FFFFFF" stroke="#E95420" stroke-width="1.2" />
+    </g>
+  <text x="100" y="408" font-size="23" font-weight="700" fill="#111827">Ubuntu Server 24</text>
+  <rect x="1652" y="383" width="472" height="38" fill="#FFFFFF" stroke="#000000" stroke-width="1" />
+  <text x="1888" y="408" font-size="20.5" font-weight="600" fill="#374151" text-anchor="middle">Virtual Machine · 12 vCPU, 16 GB RAM</text>
+
+  
+  <rect x="64" y="434" width="2060" height="560" fill="#FFFFFF" stroke="#000000" stroke-width="2" stroke-dasharray="10 5" />
+    <g transform="translate(84,445) scale(0.98)">
+      <rect x="6" y="10" width="4" height="3.6" fill="#1D63ED" />
+      <rect x="11" y="10" width="4" height="3.6" fill="#1D63ED" />
+      <rect x="16" y="10" width="4" height="3.6" fill="#1D63ED" />
+      <rect x="11" y="5.5" width="4" height="3.6" fill="#1D63ED" />
+      <rect x="16" y="5.5" width="4" height="3.6" fill="#1D63ED" />
+      <rect x="16" y="1" width="4" height="3.6" fill="#1D63ED" />
+      <rect x="21" y="10" width="4" height="3.6" fill="#1D63ED" />
+      <path d="M2 15.2h26.5c1.5 0 2.7-.8 3.3-2-.7-.5-2.1-.6-2.9-.2-.3-1.4-1.3-2.5-2.4-3.1-.7 1-.9 2.5-.3 3.6H2c-.2 5.4 3.4 9.5 9.8 9.5 7.4 0 13.7-3.4 16.5-9.5" fill="#1D63ED" />
+      <circle cx="9.2" cy="19" r="1.1" fill="#FFFFFF" />
+    </g>
+  <text x="124" y="467" font-size="23" font-weight="700" fill="#1F2937">Docker Application</text>
+
+  
+  <rect x="84" y="490" width="2020" height="282" fill="#F3F4F6" stroke="#000000" stroke-width="1.5" stroke-dasharray="4 4" />
+    <g transform="translate(104,501) scale(0.86)">
+      <path d="M15.8 2C9.2 2 9.6 4.8 9.6 4.8v2.9h6.3v.9H7.1S3 8.1 3 14.6s3.6 6.2 3.6 6.2h2.1v-3s-.1-3.6 3.5-3.6h6.1s3.4.1 3.4-3.3V5.4S22.3 2 15.8 2zm-3.4 2a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z" fill="#3776AB" />
+      <path d="M16.2 30c6.6 0 6.2-2.8 6.2-2.8v-2.9h-6.3v-.9h8.8s4.1.5 4.1-6-3.6-6.2-3.6-6.2h-2.1v3s.1 3.6-3.5 3.6h-6.1s-3.4-.1-3.4 3.3v5.5S9.7 30 16.2 30zm3.4-2a1.1 1.1 0 1 1 0-2.2 1.1 1.1 0 0 1 0-2.2z" fill="#FFD43B" />
+    </g>
+  <text x="140" y="524" font-size="23" font-weight="700" fill="#111827">Backend Container</text>
+
+  
+  <rect x="104" y="547" width="436" height="98" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" filter="url(#card-shadow)" />
+  <rect x="122" y="575" width="42" height="42" fill="#F9FAFB" stroke="#000000" stroke-width="1" />
+    <g transform="translate(130,583) scale(0.82)">
+      <circle cx="16" cy="16" r="14.5" fill="#009688" />
+      <path d="M17.2 5.5L8.8 18h6.4l-1.4 8.5L23.2 14h-6.4l.4-8.5z" fill="#FFFFFF" />
+    </g>
+  <text x="180" y="588" font-size="23" font-weight="700" fill="#111827">REST API &amp; WebSocket</text>
+  <text x="180" y="621" font-size="20.5" font-weight="600" fill="#4B5563">FastAPI · PyJWT · Bcrypt</text>
+
+  
+  <rect x="726" y="547" width="350" height="98" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" filter="url(#card-shadow)" />
+  <rect x="744" y="575" width="42" height="42" fill="#F9FAFB" stroke="#000000" stroke-width="1" />
+    <g transform="translate(753,584) scale(0.062)" fill="#111827">
+      <path d="M379,326.035h-18.852c-5.522,0-10,4.477-10,10v14.111h-14.113c-5.522,0-10,4.477-10,10V379c0,5.523,4.478,10,10,10H379c5.522,0,10-4.477,10-10v-42.965C389,330.512,384.522,326.035,379,326.035z" />
+      <path d="M166.927,350.146h-58.813c-5.522,0-10,4.477-10,10V379c0,5.523,4.478,10,10,10h58.813c5.522,0,10-4.477,10-10v-18.854C176.927,354.623,172.449,350.146,166.927,350.146z" />
+      <path d="M280.887,350.146h-58.812c-5.523,0-10,4.477-10,10V379c0,5.523,4.477,10,10,10h58.812c5.522,0,10-4.477,10-10v-18.854C290.887,354.623,286.409,350.146,280.887,350.146z" />
+      <path d="M52.965,350.146H38.852v-14.111c0-5.523-4.478-10-10-10H10c-5.522,0-10,4.477-10,10V379c0,5.523,4.478,10,10,10h42.965c5.521,0,10-4.477,10-10v-18.854C62.965,354.623,58.486,350.146,52.965,350.146z" />
+      <path d="M10,290.886h18.852c5.522,0,10-4.477,10-10v-58.812c0-5.523-4.478-10-10-10H10c-5.522,0-10,4.477-10,10v58.812C0,286.409,4.478,290.886,10,290.886z" />
+      <path d="M10,176.926h18.852c5.522,0,10-4.477,10-10v-58.812c0-5.523-4.478-10-10-10H10c-5.522,0-10,4.477-10,10v58.812C0,172.449,4.478,176.926,10,176.926z" />
+      <path d="M52.965,0H10C4.478,0,0,4.477,0,10v42.967c0,5.523,4.478,10,10,10h18.852c5.522,0,10-4.477,10-10V38.854h14.113c5.521,0,10-4.477,10-10V10C62.965,4.478,58.486,0,52.965,0z" />
+      <path d="M280.887,0h-58.812c-5.522,0-10,4.477-10,10v18.854c0,5.523,4.478,10,10,10h58.812c5.522,0,10-4.477,10-10V10C290.887,4.478,286.409,0,280.887,0z" />
+      <path d="M108.113,38.854h58.813c5.522,0,10-4.477,10-10V10c0-5.523-4.478-10-10-10h-58.813c-5.522,0-10,4.477-10,10v18.854C98.113,34.377,102.591,38.854,108.113,38.854z" />
+      <path d="M379,0h-42.965c-5.522,0-10,4.477-10,10v18.854c0,5.523,4.478,10,10,10h14.113v14.113c0,5.523,4.478,10,10,10H379c5.522,0,10-4.477,10-10V10C389,4.478,384.522,0,379,0z" />
+      <path d="M379,212.074h-18.852c-5.522,0-10,4.477-10,10v58.812c0,5.522,4.478,10,10,10H379c5.522,0,10-4.478,10-10v-58.812C389,216.551,384.522,212.074,379,212.074z" />
+      <path d="M379,98.114h-18.852c-5.522,0-10,4.477-10,10v58.812c0,5.523,4.478,10,10,10H379c5.522,0,10-4.477,10-10v-58.812C389,102.591,384.522,98.114,379,98.114z" />
+    </g>
+  <text x="800" y="588" font-size="22.5" font-weight="700" fill="#111827">Dynamic Fence &amp; ROI</text>
+  <text x="800" y="621" font-size="20" font-weight="600" fill="#4B5563">OpenCV · NumPy · Shoelace</text>
+
+  
+  <rect x="1264" y="547" width="382" height="98" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" filter="url(#card-shadow)" />
+  <rect x="1282" y="575" width="42" height="42" fill="#F9FAFB" stroke="#000000" stroke-width="1" />
+    <g transform="translate(1289,582) scale(0.86)">
+      <polygon points="16,2 28.5,9 28.5,23 16,30 3.5,23 3.5,9" fill="#0B23A9" />
+      <path d="M9.5 10.5l4.2 7.2v4.8h2.6v-4.8l4.2-7.2h-2.8l-2.7 4.9-2.7-4.9H9.5z" fill="#FFFFFF" />
+      <circle cx="24" cy="9" r="2.2" fill="#38BDF8" />
+    </g>
+  <text x="1338" y="588" font-size="22.5" font-weight="700" fill="#111827">AI &amp; Loitering Engine</text>
+  <text x="1338" y="621" font-size="20" font-weight="600" fill="#4B5563">YOLO11n · ByteTrack · psutil</text>
+
+  
+  <rect x="1832" y="547" width="252" height="98" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" filter="url(#card-shadow)" />
+  <rect x="1846" y="575" width="40" height="40" fill="#F9FAFB" stroke="#000000" stroke-width="1" />
+    <g transform="translate(1853,582) scale(0.82)">
+      <path d="M15.8 2C9.2 2 9.6 4.8 9.6 4.8v2.9h6.3v.9H7.1S3 8.1 3 14.6s3.6 6.2 3.6 6.2h2.1v-3s-.1-3.6 3.5-3.6h6.1s3.4.1 3.4-3.3V5.4S22.3 2 15.8 2zm-3.4 2a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z" fill="#3776AB" />
+      <path d="M16.2 30c6.6 0 6.2-2.8 6.2-2.8v-2.9h-6.3v-.9h8.8s4.1.5 4.1-6-3.6-6.2-3.6-6.2h-2.1v3s.1 3.6-3.5 3.6h-6.1s-3.4-.1-3.4 3.3v5.5S9.7 30 16.2 30zm3.4-2a1.1 1.1 0 1 1 0-2.2 1.1 1.1 0 0 1 0-2.2z" fill="#FFD43B" />
+    </g>
+  <text x="1896" y="588" font-size="21.5" font-weight="700" fill="#111827">Data &amp; Reports</text>
+  <text x="1896" y="621" font-size="19.2" font-weight="600" fill="#4B5563">PyMongo · SMTP</text>
+
+  
+  <line x1="540" y1="596" x2="722" y2="596" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+  <text x="633" y="564" font-size="18.8" font-weight="600" fill="#374151" text-anchor="middle">Sends frame</text>
+  <text x="633" y="586" font-size="18.8" font-weight="600" fill="#374151" text-anchor="middle">and polygon</text>
+
+  <line x1="1076" y1="596" x2="1260" y2="596" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+  <text x="1170" y="564" font-size="18.8" font-weight="600" fill="#374151" text-anchor="middle">Delivers cropped</text>
+  <text x="1170" y="586" font-size="18.8" font-weight="600" fill="#374151" text-anchor="middle">ROI sub-frame</text>
+
+  <line x1="1646" y1="596" x2="1828" y2="596" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+  <text x="1739" y="564" font-size="18.8" font-weight="600" fill="#374151" text-anchor="middle">Sends alert</text>
+  <text x="1739" y="586" font-size="18.8" font-weight="600" fill="#374151" text-anchor="middle">with JPEG frame</text>
+
+  
+  <path d="M 1455 645 L 1455 691 L 318 691 L 318 648" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+  <rect x="532" y="675" width="708" height="30" fill="#F3F4F6" />
+  <text x="886" y="697" font-size="19.5" font-weight="600" fill="#374151" text-anchor="middle">Returns detections, trajectories, fence state, and live metrics</text>
+
+  
+  <path d="M 196 648 L 196 743 L 1908 743 L 1908 648" fill="none" stroke="#000000" stroke-width="1.5" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+  <rect x="620" y="727" width="864" height="30" fill="#F3F4F6" />
+  <text x="1052" y="749" font-size="19.5" font-weight="600" fill="#374151" text-anchor="middle">Requests and retrieves authentication, alert history, and JSON evaluation reports</text>
+
+  
+  <rect x="1604" y="836" width="500" height="144" fill="#F3F4F6" stroke="#000000" stroke-width="1.5" stroke-dasharray="4 4" />
+  <text x="1624" y="866" font-size="23" font-weight="700" fill="#111827">Database Container</text>
+
+  
+  <rect x="1624" y="889" width="460" height="76" fill="#FFFFFF" stroke="#000000" stroke-width="1.4" filter="url(#card-shadow)" />
+  <rect x="1638" y="903" width="48" height="48" fill="#F9FAFB" stroke="#000000" stroke-width="1" />
+    <g transform="translate(1647,912) scale(0.95)">
+      <path d="M16.2 2c-.4 1.7-6.6 6.4-6.6 13.7 0 5.6 4 9.9 6.1 11.4l.4 2.9h1.2l.3-2.9c2.2-1.6 6.1-5.8 6.1-11.4C23.7 8.4 17 3.7 16.2 2z" fill="#00684A" />
+      <path d="M16.2 2v25.1c2.2-1.6 6.1-5.8 6.1-11.4C22.3 8.4 17 3.7 16.2 2z" fill="#00ED64" />
+    </g>
+  <text x="1702" y="921" font-size="23.5" font-weight="700" fill="#111827">MongoDB</text>
+  <text x="1702" y="953" font-size="20.5" font-weight="600" fill="#4B5563">NoSQL Document DB</text>
+
+  
+  <line x1="1994" y1="886" x2="1994" y2="648" stroke="#000000" stroke-width="1.7" marker-start="url(#arrow-dark)" marker-end="url(#arrow-dark)" />
+  <rect x="1400" y="787" width="582" height="32" fill="#FFFFFF" />
+  <text x="1976" y="810" font-size="19.5" font-weight="600" fill="#374151" text-anchor="end">Reads and stores users, JPEG alerts, and evaluations</text>
+
+  
+  <rect x="64" y="1068" width="1186" height="156" fill="#FFFFFF" stroke="#000000" stroke-width="1.5" stroke-dasharray="6 4" />
+  <text x="86" y="1099" font-size="23" font-weight="700" fill="#374151">Deployment</text>
+
+  
+  <rect x="92" y="1122" width="388" height="88" fill="#F3F4F6" stroke="#000000" stroke-width="1.3" filter="url(#card-shadow)" />
+  <rect x="106" y="1140" width="52" height="52" fill="#FFFFFF" stroke="#000000" stroke-width="1" />
+    <g transform="translate(117,1154) scale(0.92)">
+      <rect x="6" y="10" width="4" height="3.6" fill="#1D63ED" />
+      <rect x="11" y="10" width="4" height="3.6" fill="#1D63ED" />
+      <rect x="16" y="10" width="4" height="3.6" fill="#1D63ED" />
+      <rect x="11" y="5.5" width="4" height="3.6" fill="#1D63ED" />
+      <rect x="16" y="5.5" width="4" height="3.6" fill="#1D63ED" />
+      <rect x="16" y="1" width="4" height="3.6" fill="#1D63ED" />
+      <rect x="21" y="10" width="4" height="3.6" fill="#1D63ED" />
+      <path d="M2 15.2h26.5c1.5 0 2.7-.8 3.3-2-.7-.5-2.1-.6-2.9-.2-.3-1.4-1.3-2.5-2.4-3.1-.7 1-.9 2.5-.3 3.6H2c-.2 5.4 3.4 9.5 9.8 9.5 7.4 0 13.7-3.4 16.5-9.5" fill="#1D63ED" />
+      <circle cx="9.2" cy="19" r="1.1" fill="#FFFFFF" />
+    </g>
+  <text x="174" y="1159" font-size="23" font-weight="700" fill="#111827">Docker Compose</text>
+  <text x="174" y="1189" font-size="20" fill="#4B5563">Orchestrates app &amp; database</text>
+
+  
+  <line x1="480" y1="1166" x2="734" y2="1166" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow)" />
+  <text x="607" y="1150" font-size="19.2" font-weight="600" fill="#374151" text-anchor="middle">Builds container image</text>
+
+  
+  <rect x="738" y="1122" width="492" height="88" fill="#F3F4F6" stroke="#000000" stroke-width="1.3" filter="url(#card-shadow)" />
+  <rect x="752" y="1140" width="52" height="52" fill="#FFFFFF" stroke="#000000" stroke-width="1" />
+    <g transform="translate(763,1154) scale(0.92)">
+      <rect x="6" y="10" width="4" height="3.6" fill="#1D63ED" />
+      <rect x="11" y="10" width="4" height="3.6" fill="#1D63ED" />
+      <rect x="16" y="10" width="4" height="3.6" fill="#1D63ED" />
+      <rect x="11" y="5.5" width="4" height="3.6" fill="#1D63ED" />
+      <rect x="16" y="5.5" width="4" height="3.6" fill="#1D63ED" />
+      <rect x="16" y="1" width="4" height="3.6" fill="#1D63ED" />
+      <rect x="21" y="10" width="4" height="3.6" fill="#1D63ED" />
+      <path d="M2 15.2h26.5c1.5 0 2.7-.8 3.3-2-.7-.5-2.1-.6-2.9-.2-.3-1.4-1.3-2.5-2.4-3.1-.7 1-.9 2.5-.3 3.6H2c-.2 5.4 3.4 9.5 9.8 9.5 7.4 0 13.7-3.4 16.5-9.5" fill="#1D63ED" />
+      <circle cx="9.2" cy="19" r="1.1" fill="#FFFFFF" />
+    </g>
+  <text x="820" y="1159" font-size="23" font-weight="700" fill="#111827">Docker Image</text>
+  <text x="820" y="1189" font-size="19.8" fill="#4B5563">FastAPI · OpenCV · YOLO11n · ByteTrack</text>
+
+  
+  <line x1="984" y1="1122" x2="984" y2="999" stroke="#000000" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#arrow-dark)" />
+  <rect x="448" y="1015" width="522" height="32" fill="#F9FAFB" />
+  <text x="964" y="1038" font-size="19.5" font-weight="600" fill="#374151" text-anchor="end">Deploys and runs containers on Ubuntu Server 24</text>
+
+  
+  
+  <line x1="468" y1="204" x2="468" y2="535" stroke="#000000" stroke-width="1.8" marker-start="url(#arrow-dark)" marker-end="url(#arrow-dark)" />
+  <rect x="24" y="238" width="438" height="58" fill="#FFFFFF" />
+  <text x="458" y="261" font-size="19.2" font-weight="400" fill="#111827" text-anchor="end">Authenticates, uploads MP4 &amp; exports JSON</text>
+  <text x="458" y="287" font-size="18.8" fill="#4B5563" text-anchor="end">HTTP</text>
+
+  
+  <line x1="512" y1="204" x2="512" y2="535" stroke="#000000" stroke-width="1.8" marker-start="url(#arrow-dark)" marker-end="url(#arrow-dark)" />
+  <rect x="518" y="238" width="466" height="58" fill="#FFFFFF" />
+  <text x="522" y="261" font-size="19.2" font-weight="400" fill="#111827">Exchanges live frames, fence vertices &amp; metrics</text>
+  <text x="522" y="287" font-size="18.8" fill="#4B5563">WebSocket</text>
+
+  
+  <path d="M 1874 206 L 1874 272 L 1034 272 L 1034 510 L 532 510 L 532 535" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#arrow-dark)" />
+  <rect x="1196" y="255" width="506" height="31" fill="#FFFFFF" />
+  <text x="1449" y="277" font-size="19.2" font-weight="600" fill="#1F2937" text-anchor="middle">Streams RTSP/TCP IP video directly to backend</text>
+</svg>
